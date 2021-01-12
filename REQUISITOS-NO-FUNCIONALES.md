@@ -1,7 +1,7 @@
 
 _Del producto_
 * RNF-01 Tiempo de respuesta
-> Realizar toda funcionalidad de la plataforma y transacciones, respondiendo en menos de 5 segundos.
+* * Realizar toda funcionalidad de la plataforma y transacciones, respondiendo en menos de 5 segundos.
 * RNF-02 Eficiencia
 Operar adecuadamente con más de 1000 clientes simultáneos en diferentes establecimientos.
 * RNF-03 Actualización
