@@ -1,1 +1,0 @@
-A través de la wiki se pueden encontrar los distintos pilares para la el desarrollo del proyecto. 
