@@ -18,7 +18,10 @@ Bajo el argumento de que al venir de generaciones donde las redes sociales han a
 ![Logo temporal](https://github.com/SistemasTecTlaxiaco/Fundamentos-Ing.-Software/blob/545131c5935d6278d5eea894791bab2bb2ed8598/Logo%20temporal.jpeg)
 
 ### Integrantes del equipo
-*Nancy Velasco Santiago
-* Dulce Belem Mendoza Acuña
-* Brenda López Pérez
-* Jeser Leonel Peña Nieto
+
+| Nombre del colaborador | Roles que desempeña |
+| ------------- | ------------- |
+| Nancy Velasco Santiago  | Líder del proyecto y diseñadora  |
+| Dulce Belem Mendoza Acuña  | Programadora y Analista  |
+| Brenda López Pérez  | Tester  |
+| Jeser Leonel Peña Nieto  | Diseñador de base de datos  |
