@@ -74,5 +74,6 @@ V(G) = 3<br />
 
 ***
 <br />
-![CASO 1](https://github.com/SistemasTecTlaxiaco/Fundamentos-Ing.-Software/blob/264ea690fe4abadbe6afb60b416878adde6a0406/casos%20de%20prueba/Casos%20de%20prueba_page-0001.jpg)
-![CASO2](casos de prueba/Casos de prueba_page-0002.jpg)
+
+
+[CASO 1](https://github.com/SistemasTecTlaxiaco/Fundamentos-Ing.-Software/blob/264ea690fe4abadbe6afb60b416878adde6a0406/casos%20de%20prueba/Casos%20de%20prueba_page-0001.jpg)
