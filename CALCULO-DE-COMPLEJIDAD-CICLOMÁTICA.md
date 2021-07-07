@@ -13,7 +13,8 @@ Todo lo anterior ayuda a formar el test case. Un caso de prueba o test case es, 
 
 ***
 <br />
-**# 2.	Diseñar el grafo de login para calcular la complejidad por medio de la técnica de las regiones y determinar el número de caminos que ejecuta el login. **<br /><br />
+**# 2.	Diseñar el grafo de login para calcular la complejidad por medio de la técnica de las regiones y determinar el número de caminos que ejecuta el login. ** 
+<br /><br />
 **Grafo de login de establecimiento** <br /><br />
 [grafo login establecimiento](https://drive.google.com/file/d/1BhPvUvUCFNqdjxpiPV3gSkirHLycLGS5/view?usp=sharing)
 Considerando que x es el teléfono del establecimiento y “y” es la contraseña del mismo, con el que se registró. Se llevan a cabo los siguientes sucesos. En donde se leen los datos, se verifica que los campos no estén vacíos y se restringe el teléfono a 10 dígitos, así como la contraseña a 8 caracteres. Si pasa ello, se verifica la existencia en la base de datos, repitiendo este proceso hasta que coincida el usuario y contraseña, momento en el que avanza a la apertura del perfil del establecimiento. Con los que finaliza el grafo. 
@@ -64,4 +65,29 @@ En el grafos descrito para el login, se tienen 2 regiones cerradas por el if y l
 rr = 2
 V(G)= 2 + 1
 V(G) = 3
+<br />
+
+***
+
+**#  CASOS DE PRUEBA**
+
+***
+<br />
+Casos de prueba cliente 
+CP-001 Registro cliente
+Nombre del proyecto:	Food_exe	Prueba Diseñada por:	Dulce Belem Mendoza Acuña
+ID caso de prueba:	CP-001	Fecha de diseño: 	28/06/21
+Prioridad (A/M/B):	A	Fecha de Ejecución: 	03/07/21
+Nombre del módulo:	Login cliente.
+Título de la prueba:	Registro cliente.
+Descripción:	Validar la creación de un nuevo usuario cliente. 
+Precondiciones:	Datos del usuario cliente a registrar.
+Dependencias:	Ninguna.
+Paso	Descripción	Datos de prueba	Resultado esperado	Resultado actual	Estado (Paso/Fallo)	Notas
+1	Ingreso a la página	https://foodexe.herokuapp.com/registro_cliente	Página login registro cliente			
+2	Ingresar nombre de usuario					
+3	Ingresar contraseña					
+4	Ingresar teléfono					
+5	Clic en botón “Registrar”		Página de inicio cliente			
+Postcondiciones:	El sistema debe de cargar la página inicial para el cliente con todas las secciones asignadas al perfil. 
 
