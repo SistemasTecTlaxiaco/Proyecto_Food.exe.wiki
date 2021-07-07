@@ -17,7 +17,7 @@ Todo lo anterior ayuda a formar el test case. Un caso de prueba o test case es, 
 <br /><br />
 **Grafo de login de establecimiento **
 <br /><br />
-[grafo login establecimiento](https://drive.google.com/file/d/1BhPvUvUCFNqdjxpiPV3gSkirHLycLGS5/view?usp=sharing)
+
 Considerando que x es el teléfono del establecimiento y “y” es la contraseña del mismo, con el que se registró. Se llevan a cabo los siguientes sucesos. En donde se leen los datos, se verifica que los campos no estén vacíos y se restringe el teléfono a 10 dígitos, así como la contraseña a 8 caracteres. Si pasa ello, se verifica la existencia en la base de datos, repitiendo este proceso hasta que coincida el usuario y contraseña, momento en el que avanza a la apertura del perfil del establecimiento. Con los que finaliza el grafo. 
 <br />
 1.	Escribe “x” y “y” en el formulario de inicio de sesión. El programa lee los datos. 
@@ -46,7 +46,7 @@ V(G) = 3 <br /><br />
 **# 3.	Utilizar las formulas matématicas para determinar la complejidad ciclomatica y determinar cuantos casos de prueba se debe hacer al login.**
 <br />
 Se considera que ambos grafos trabajados son equivalentes, ya que llevan a cabo las mismas actividades aunque con diferentes interfaces y datos. La lógica se mantiene.
-A partir de un grafo de control G=(N, V), donde N es un conjunto de nodos y V un conjunto de arcos entre los nodos, se calcula la complejidad ciclomática de varias maneras que resultan equivalentes. Una es más cómoda para el trabajo manual y las otras para el proceso automático. <br />
+A partir de un grafo de control G=(N, V), donde N es un conjunto de nodos y V un conjunto de arcos entre los nodos, se calcula la complejidad ciclomática de varias maneras que resultan equivalentes. Una es más cómoda para el trabajo manual y las otras para el proceso automático. <br /> <br />
 Definición 1: Sean a: número de arcos y n: número de nodos; entonces la complejidad ciclomática o número ciclomático se define como: 
 ν(G) = a – n + 2<br />
 Donde identificamos en nuestro grafo 5 arcos y 4 nodos.<br />
@@ -75,4 +75,4 @@ V(G) = 3<br />
 ***
 <br />
 ![CASO 1](https://github.com/SistemasTecTlaxiaco/Fundamentos-Ing.-Software/blob/264ea690fe4abadbe6afb60b416878adde6a0406/casos%20de%20prueba/Casos%20de%20prueba_page-0001.jpg)
-
+![https://github.com/SistemasTecTlaxiaco/Fundamentos-Ing.-Software/blob/264ea690fe4abadbe6afb60b416878adde6a0406/casos%20de%20prueba/Casos%20de%20prueba_page-0002.jpg](CASO2)
