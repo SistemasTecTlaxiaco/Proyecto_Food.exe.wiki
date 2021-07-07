@@ -1,7 +1,8 @@
 **Calcular la complejidad ciclomática para poder realizar el no de casos de prueba.**
 ***
 <br />
-**# 1.	Leer el documento para calcular la complejidad ciclomática de login que se diseño para el acceso al sistema.**
+
+**# 1.	Leer el documento para calcular la complejidad ciclomática de login que se diseño para el acceso al sistema.** <br />
 Con base en la documentación proporcionada, se realizarán los grafos sabiendo que en principio cada instrucción se representará como un nodo. Ahora bien, existen dos tipos de instrucción: 
 a)	Las que tienen un sucesor único, como las asignaciones y las instrucciones de lectura;
 b)	Las que tienen dos o más sucesores posibles, como el if, la Condición del for y el case. 
@@ -12,8 +13,8 @@ Todo lo anterior ayuda a formar el test case. Un caso de prueba o test case es, 
 
 ***
 <br />
-**# 2.	Diseñar el grafo de login para calcular la complejidad por medio de la técnica de las regiones y determinar el número de caminos que ejecuta el login.**
-**Grafo de login de establecimiento**
+**# 2.	Diseñar el grafo de login para calcular la complejidad por medio de la técnica de las regiones y determinar el número de caminos que ejecuta el login.** <br />
+**Grafo de login de establecimiento** <br />
 [grafo login establecimiento](https://drive.google.com/file/d/1BhPvUvUCFNqdjxpiPV3gSkirHLycLGS5/view?usp=sharing)
 Considerando que x es el teléfono del establecimiento y “y” es la contraseña del mismo, con el que se registró. Se llevan a cabo los siguientes sucesos. En donde se leen los datos, se verifica que los campos no estén vacíos y se restringe el teléfono a 10 dígitos, así como la contraseña a 8 caracteres. Si pasa ello, se verifica la existencia en la base de datos, repitiendo este proceso hasta que coincida el usuario y contraseña, momento en el que avanza a la apertura del perfil del establecimiento. Con los que finaliza el grafo. 
 
@@ -25,7 +26,8 @@ Por la definición de regiones cerradas, sabiendo que “rr” corresponde a dic
 V(G) = rr+1; Donde rr=2 regiones cerradas. 
 V(G) = 2+1
 V(G) = 3 
-**Grafo de login del usuario comensal**
+<br />
+**Grafo de login del usuario comensal** <br />
 Considerando que x es el teléfono del comensal y “y” es la contraseña del mismo, con el que se registró. Se llevan a cabo los siguientes sucesos. En donde se leen los datos, se verifica que los campos no estén vacíos y se restringe el teléfono a 10 dígitos, así como la contraseña a 8 caracteres. Si pasa ello, se verifica la existencia en la base de datos, repitiendo este proceso hasta que coincida el usuario y contraseña, momento en el que avanza a la apertura del perfil del comensal Con los que finaliza el grafo. 
 
 1.	Escribe “x” y “y” en el formulario de inicio de sesión. El programa lee los datos. 
@@ -36,46 +38,26 @@ Por la definición de regiones cerradas, sabiendo que “rr” corresponde a dic
 V(G) = rr+1; Donde rr=2 regiones cerradas. 
 V(G) = 2+1
 V(G) = 3 
-Ahora, se puede visualizar el listado de caminos, así como el más corto en el mejor de los casos. Es decir, cuando el usuario conoce con exactitud los valores del teléfono y contraseña con el que se registró, por lo que inicia sesión sin contratiempos, con solo 4 pasos. 
+***
+<br />
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-3.	Utilizar las formulas matématicas para determinar la complejidad ciclomatica y determinar cuantos casos de prueba se debe hacer al login.
+**# 3.	Utilizar las formulas matématicas para determinar la complejidad ciclomatica y determinar cuantos casos de prueba se debe hacer al login.**
+<br />
 Se considera que ambos grafos trabajados son equivalentes, ya que llevan a cabo las mismas actividades aunque con diferentes interfaces y datos. La lógica se mantiene.
-A partir de un grafo de control G=(N, V), donde N es un conjunto de nodos y V un conjunto de arcos entre los nodos, se calcula la complejidad ciclomática de varias maneras que resultan equivalentes. Una es más cómoda para el trabajo manual y las otras para el proceso automático. 
+A partir de un grafo de control G=(N, V), donde N es un conjunto de nodos y V un conjunto de arcos entre los nodos, se calcula la complejidad ciclomática de varias maneras que resultan equivalentes. Una es más cómoda para el trabajo manual y las otras para el proceso automático. <br />
 Definición 1: Sean a: número de arcos y n: número de nodos; entonces la complejidad ciclomática o número ciclomático se define como: 
 ν(G) = a – n + 2
 Donde identificamos en nuestro grafo 5 arcos y 4 nodos.
 a=5 ; n=4
 V(G) = 5 – 4 + 2
-V(G) = 3
+V(G) = 3 <br />
 Definición 2: Sea nps el número de nodos con predicado simple (es decir, nodos de los que parten dos caminos); entonces la complejidad ciclomática o número ciclomático se define como: 
 ν(G) = 1 + nps
 En nuestro grafo identificamos 2 predicados simples, correspondientes al modo 2 y 3. Por lo que:
 nps = 2
 V(G) = 1 + 2
 V(G) = 3
-
+<br />
 Definición 3: Sea rr el número de regiones rodeadas completamente por arcos del grafo; entonces la complejidad ciclomática o número ciclomático se define como: 
 ν(G) = rr + 1
 En el grafos descrito para el login, se tienen 2 regiones cerradas por el if y la repetición. Teniendo así: 
