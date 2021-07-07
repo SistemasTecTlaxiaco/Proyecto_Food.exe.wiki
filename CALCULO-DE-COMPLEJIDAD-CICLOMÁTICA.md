@@ -1,5 +1,6 @@
 **Calcular la complejidad ciclomática para poder realizar el no de casos de prueba.**
-
+***
+<br />
 **# 1.	Leer el documento para calcular la complejidad ciclomática de login que se diseño para el acceso al sistema.**
 Con base en la documentación proporcionada, se realizarán los grafos sabiendo que en principio cada instrucción se representará como un nodo. Ahora bien, existen dos tipos de instrucción: 
 a)	Las que tienen un sucesor único, como las asignaciones y las instrucciones de lectura;
@@ -9,7 +10,8 @@ Lo principal en esta práctica, es calcular la complejidad ciclomatica. Sabiendo
 Se consideran además, tres métodos o definiciones para el cálculo de complejidad ciclomatica; la clásica, por predicados simples y por regiones cerradas.  También se determina el camino general, el las corto y los posibles casos, sabiendo que cada camino en un grafo puede convertirse en un vector de dimensión igual al número de arcos en el grafo. Cada elemento del vector corresponde a un arco y puede tomar los valores cero o uno, dependiendo de si el arco correspondiente participa en el camino o no.
 Todo lo anterior ayuda a formar el test case. Un caso de prueba o test case es, en ingeniería del software, un conjunto de condiciones o variables bajo las cuales un analista determinará si una aplicación, un sistema software (software system), o una característica de éstos es parcial o completamente satisfactoria. Para cumplir y monitorizar los casos de prueba posibles, se ocupará Test Rail; TestRail es una solución de gestión de casos de prueba para aseguramiento de la calidad (QA) y equipos de desarrollo, que está diseñada para ayudar a los usuarios a organizar, gestionar y rastrear el proceso de prueba del software de la empresa.
 
-
+***
+<br />
 **# 2.	Diseñar el grafo de login para calcular la complejidad por medio de la técnica de las regiones y determinar el número de caminos que ejecuta el login.**
 **Grafo de login de establecimiento**
 [grafo login establecimiento](https://drive.google.com/file/d/1BhPvUvUCFNqdjxpiPV3gSkirHLycLGS5/view?usp=sharing)
