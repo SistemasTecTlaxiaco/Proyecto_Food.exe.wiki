@@ -18,6 +18,8 @@ Todo lo anterior ayuda a formar el test case. Un caso de prueba o test case es, 
 **Grafo de login de establecimiento **
 <br /><br />
 
+![GRAFO](https://github.com/SistemasTecTlaxiaco/Fundamentos-Ing.-Software/blob/397212326d1defec578d8ad4573adece810fa27d/casos%20de%20prueba/Imagen1.jpg)
+
 Considerando que x es el teléfono del establecimiento y “y” es la contraseña del mismo, con el que se registró. Se llevan a cabo los siguientes sucesos. En donde se leen los datos, se verifica que los campos no estén vacíos y se restringe el teléfono a 10 dígitos, así como la contraseña a 8 caracteres. Si pasa ello, se verifica la existencia en la base de datos, repitiendo este proceso hasta que coincida el usuario y contraseña, momento en el que avanza a la apertura del perfil del establecimiento. Con los que finaliza el grafo. 
 <br />
 1.	Escribe “x” y “y” en el formulario de inicio de sesión. El programa lee los datos. 
