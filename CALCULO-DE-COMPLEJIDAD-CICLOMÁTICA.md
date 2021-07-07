@@ -2,7 +2,7 @@
 ***
 <br />
 
-**# 1.	Leer el documento para calcular la complejidad ciclomática de login que se diseño para el acceso al sistema.** <br />
+**# 1.	Leer el documento para calcular la complejidad ciclomática de login que se diseño para el acceso al sistema.** <br /><br />
 Con base en la documentación proporcionada, se realizarán los grafos sabiendo que en principio cada instrucción se representará como un nodo. Ahora bien, existen dos tipos de instrucción: 
 a)	Las que tienen un sucesor único, como las asignaciones y las instrucciones de lectura;
 b)	Las que tienen dos o más sucesores posibles, como el if, la Condición del for y el case. 
@@ -13,11 +13,11 @@ Todo lo anterior ayuda a formar el test case. Un caso de prueba o test case es, 
 
 ***
 <br />
-**# 2.	Diseñar el grafo de login para calcular la complejidad por medio de la técnica de las regiones y determinar el número de caminos que ejecuta el login.** <br />
-**Grafo de login de establecimiento** <br />
+**# 2.	Diseñar el grafo de login para calcular la complejidad por medio de la técnica de las regiones y determinar el número de caminos que ejecuta el login. **<br /><br />
+**Grafo de login de establecimiento** <br /><br />
 [grafo login establecimiento](https://drive.google.com/file/d/1BhPvUvUCFNqdjxpiPV3gSkirHLycLGS5/view?usp=sharing)
 Considerando que x es el teléfono del establecimiento y “y” es la contraseña del mismo, con el que se registró. Se llevan a cabo los siguientes sucesos. En donde se leen los datos, se verifica que los campos no estén vacíos y se restringe el teléfono a 10 dígitos, así como la contraseña a 8 caracteres. Si pasa ello, se verifica la existencia en la base de datos, repitiendo este proceso hasta que coincida el usuario y contraseña, momento en el que avanza a la apertura del perfil del establecimiento. Con los que finaliza el grafo. 
-
+<br />
 1.	Escribe “x” y “y” en el formulario de inicio de sesión. El programa lee los datos. 
 2.	Si ((x!= Null) & (y!= Null)) & ((x.length ==10) & (y.length ==8)) entonces:
 3.	Repite: Comprueba que “x” & “y” existen en la base de datos, hasta coincidir dato.
@@ -26,8 +26,8 @@ Por la definición de regiones cerradas, sabiendo que “rr” corresponde a dic
 V(G) = rr+1; Donde rr=2 regiones cerradas. 
 V(G) = 2+1
 V(G) = 3 
-<br />
-**Grafo de login del usuario comensal** <br />
+<br /><br />
+**Grafo de login del usuario comensal** <br /><br />
 Considerando que x es el teléfono del comensal y “y” es la contraseña del mismo, con el que se registró. Se llevan a cabo los siguientes sucesos. En donde se leen los datos, se verifica que los campos no estén vacíos y se restringe el teléfono a 10 dígitos, así como la contraseña a 8 caracteres. Si pasa ello, se verifica la existencia en la base de datos, repitiendo este proceso hasta que coincida el usuario y contraseña, momento en el que avanza a la apertura del perfil del comensal Con los que finaliza el grafo. 
 
 1.	Escribe “x” y “y” en el formulario de inicio de sesión. El programa lee los datos. 
