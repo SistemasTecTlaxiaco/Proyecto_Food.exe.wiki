@@ -46,3 +46,21 @@ En promedio, las organizaciones de servicios de campo que utilizan el software d
 
 ***
 # OBJETIVOS DEL SISTEMA <br />
+
+***
+# REQUISITOS DE INFORMACIÓN <br/>
+
+***
+# REQUSITOS FUNCIONALES <br/>
+
+***
+# DEFINICION DE ACTORES <br/>
+
+***
+# CASO DE USOS <br />
+
+***
+# REQUISITOS NO FUNCIONALES<br />
+
+***
+# MATRIZ DE RASTREABILIDAD<br />
