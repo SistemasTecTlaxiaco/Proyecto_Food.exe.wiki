@@ -4,7 +4,6 @@
 * LISTA DE TABLAS <br/>
 * INTRODUCCIÓN	<br/>
 * PARTICIPANTES EN EL PROYECTO	<br />
-* ALCANCE DE LA ARQUITECTURA	<br />
 * OBJETIVOS DEL SISTEMA <br />
 * REQUISITOS DE INFORMACIÓN <br />
 * REQUISITOS FUNCIONALES <br />
@@ -46,4 +45,4 @@ En promedio, las organizaciones de servicios de campo que utilizan el software d
 
 
 ***
-# ALCANCE DE LA ARQUITECTURA<br />
+# OBJETIVOS DEL SISTEMA <br />
