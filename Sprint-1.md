@@ -319,26 +319,26 @@ Se conserva la imagen de fondo, el logo lateral y el pie de la página con datos
 La página para inicio se sesión, solicita los campos: usuario y contraseña. Se ocupa un formulario donde al dar click en el botón de tipo input, se ocupan los datos con la página validar.php
 Se ocupan los archivos previos para el encabezado y el pie de página encapsulándolo en un archivo php para llamarlos.
 
-![]()
+![](https://github.com/SistemasTecTlaxiaco/Fundamentos-Ing.-Software/blob/master/NewCODIFICACI%C3%93N.png)
 
 Para el registro del establecimiento se vuelve a importar la hoja de estilos y se emplean funciones del archivo javascript importado, por ejemplo, para validar datos y la geolocalización.
 Se ocupan los archivos previos para el encabezado y el pie de página encapsulándolo en un archivo php para llamarlos.
 
-![]()
+![](https://github.com/SistemasTecTlaxiaco/Fundamentos-Ing.-Software/blob/master/NewCODIFICACI%C3%93N%202.jpg)
 En el archivo .js o javascript se implementa la función de geolocalización. Obtiene la ubicación del dispositivo siempre que el usuario permita. Se obtienen los datos de latitud y longitud, mostrándolos y almacenándolos.
 
-![]()
+![](https://github.com/SistemasTecTlaxiaco/Fundamentos-Ing.-Software/blob/master/NewCODIFICACI%C3%93N%203.jpg)
 Dentro del mismo archivo javascript se implementa la función para validar los campos, para ello se usan las expresiones regualres:
 * Para el nombre se permite cualquier combinación de mayúsculas y minúsculas, de la A-Z, permite acentos y evade caracteres especiales o números.
 * Para la contraseña, ésta debe tener entre 8 y 16 caracteres; al menos una minúscula, una mayúscula y no puede tener otros símbolos o espacios.
 * Para el número de teléfono se debe incluir o no, el código del país, se pone por defecto en 052 que refiere a México, de ahí permite diez dígitos del número.
 
-![]()
+![](https://github.com/SistemasTecTlaxiaco/Fundamentos-Ing.-Software/blob/master/NewCODIFICACI%C3%93N%204.jpg)
 Se crea un archivo predeterminado para el encabezado, almacenándolo en la carpeta de vistas.
 Se mantiene el formato HTML con el encabezado que permite el lenguaje y justificación del contenido.
 Se ocupa la hoja de estilos css creada anteriormente y se coloca una sección en forma de lista con la única opción por ahora, de regresar a la página inicial.
 
-![]()
+![](https://github.com/SistemasTecTlaxiaco/Fundamentos-Ing.-Software/blob/master/NewCODIFICACI%C3%93N%20%205.png)
 Se crea un archivo predeterminado para el pie de página, almacenándolo en la carpeta de vistas. Se mantiene el formato HTML con el encabezado que permite el lenguaje y justificación del contenido. Se ocupa la hoja de estilos css creada anteriormente y se coloca una sección en forma de lista con las opciones de contacto y otras aún por definirse.
 
 ![]()
@@ -351,13 +351,13 @@ El Product Owner se encargó de organizar e invitar a la reunión a todo el equi
 Para la prueba de funcionamiento se emplea la ventana de inicio de sesión, donde al ingresar correctamente los datos, no muestra ningún mensaje, aunque en este punto aún no se realiza la conexión por lo que no realiza ninguna acción.
 En el caso de la contraseña no muestra los caracteres introducidos.
 
-![]()
+![](https://github.com/SistemasTecTlaxiaco/Fundamentos-Ing.-Software/blob/master/SPRINT%20REVIEW%20(SPRINT%202).jpg)
 Para la prueba de funcionamiento de la validación desde el uso de funciones de javascript, notamos que al ingresar incorrectamente la contraseña, ya sea que se exceda el límite, sean menos caracteres, no se use al menos una mayúscula o minúscula o se omitan el ingreso de un número, o uso de caracteres especiales, en todos esos casos, se muestra por el navegador el mensaje de error, teniendo que corregir el dato para avanzar.
 
-![]()
+![](https://github.com/SistemasTecTlaxiaco/Fundamentos-Ing.-Software/blob/master/SPRINT%20REVIEW%20(SPRINT%202)%202.jpg)
 En el caso del teléfono, notamos que al ingresar incorrectamente el dato, ya sea que se exceda el límite, sean menos números, o se llegue a usar letras, en todos esos casos, se muestra por el navegador el mensaje de error, teniendo que corregir el dato para avanzar.
 
-![]()
+![](https://github.com/SistemasTecTlaxiaco/Fundamentos-Ing.-Software/blob/master/SPRINT%20REVIEW%20(SPRINT%202)%203.jpg)
 ## RESULTADOS Y CONCLUSIÓN
 <br />
 Al final de los dos Sprint lograron cumplirse los objetivos de cada uno, donde cada integrante del equipo se encargó de cierta tarea en específico y tal como lo previsto, se ocuparon recursos previos como requisitos funcionales y no funcionales, para generar las historias de uso y así poder establecer una pila de trabajo, se implementó, además, el modelo vista controlador para la correcta separación del código en tres capas diferentes, acotadas por su responsabilidad, en lo que se llaman Modelos, Vistas y Controladores. Lo anterior mejoró la administración de cambios y volvió más dinámico al código. El login se creó con éxito para cada uno de nuestros clientes objetivos; el establecimiento, por una parte, y el comensal por otra, dejando abierta la posibilidad de entrar a la página sin previo registro solo para explorar las opciones de forma rápida. Se respetaron la paleta de colores y diseño aprobado por el cliente con anterioridad. Se cumplió también el objetivo de diseñar el frontend, ya que éste consistió en la conversión de datos en una interfaz gráfica para que el usuario pueda ver e interactuar con la información de forma digital usando HTML, CSS y JavaScript.
