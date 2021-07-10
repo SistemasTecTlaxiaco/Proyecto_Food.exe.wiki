@@ -214,22 +214,74 @@ En este proyecto lo creamos como se muestra a continuación, creando para cada v
 ## CODIFICACIÓN
 <br />
 Pone como predeterminado el archivo index, en caso de que no se encuentre el directorio solicitado no se generan errores y se mantiene todo controlado.
+
 ![]()
 
 Muestra con require el archivo en el directorio concatenado, con base en el nombre recibido como parámetro de la función. Abre las vistas especificadas.
+
 ![]()
 
 El controlador será la clase padre de los demás controladores al instanciar View y así poder abrir las vistas según el url especificado.
+
 ![]()
 
 La clase App por defecto llama al archivo de errores llama al archivo de errores en caso de encontrar directorio especificado. El constructor obtiene la url de la barra de direcciones los separa en una regla y obtiene el archivo que equivale el controlador para ejecutarlo y éste a su vez muestra el archivo html y php
 
+![]()
 
+Se utilizó Visual Code para la codificación en donde se incluyen elementos como etiquetas de texto, las secciones para posteriormente aplicarle estilos.
+En esta primera vista se coloca el logo, los botones para redireccionar a otras páginas. Se ocupan los archivos previos para el encabezado y el pie de página encapsulándolo en un archivo php para llamarlos.
 
+![]()
 
+La pagina para inicio se sesión, solicita los campos: teléfono y contraseña. Se ocupa un formulario donde al dar click en el botón de tipo input, se ocupan los datos con la página validar.php
+Se ocupan los archivos previos para el encabezado y el pie de página encapsulándolo en un archivo php para llamarlos.
 
-### SPRINT REVIEW (SPRINT 1)
+![]()
+
+Para el registro del cliente o comensal se vuelve a importar la hoja de estilos, el formulario acciona el archivo para el ingreso en la base de datos donde emplea los valores almacenados según el control al que pertenecen. Se emplean funciones del archivo javascript importado, por ejemplo, para validar datos y la geolocalización. Se ocupan los archivos previos para el encabezado y el pie de página encapsulándolo en un archivo php
+
+![]()
+
+En el archivo .js o javascript se implementa la función de geolocalización. Obtiene la ubicación del dispositivo siempre que el usuario permita. Se obtienen los datos de latitud y longitud, mostrándolos y almacenándolos.
+
+![]()
+
+Dentro del mismo archivo javascript se implementa la función para validar los campos, para ello se usan las expresiones regualres:
+* Para el nombre se permite cualquier combinación de mayúsculas y minúsculas, de la A-Z, permite acentos y evade caracteres especiales o números.
+* Para la contraseña, ésta debe tener entre 8 y 16 caracteres; al menos una minúscula, una mayúscula y no puede tener otros símbolos o espacios.
+* Para el número de teléfono se debe incluir o no, el código del país, se pone por defecto en 052 que refiere a México, de ahí permite diez dígitos del número.
+En todos los casos, si no cumple con el criterio, el campo se remarca en color rojo y no permite avanzar con el ingreso hasta corregir la información.
+
+![]()
+
+Para la hoja de estilos se establecen las propiedades usando todo tipo de selectores; uno global para asignar el relleno, margen, fuente y alineación, selectores de sección, por identificadores (ID), clase y demás. Se añaden los colores de letra, fondo, tamaño, margen de controles y demás atributos.
+
+![]()
+
+Se emplea una segunda hoja de estilos para que la plataforma sea dinámica, ya que prevee el tamaño de la ventana en donde se muestra el contenido, cambiando proporcionalmente el tamaño de la sección que engloba el contenido, el pie de página y otras propiedades.
+
+![]()
+
+## SPRINT REVIEW (SPRINT 1)
 <br />
+El Sprint Review es uno de los cinco eventos de Scrum, y ocurre en el final del Sprint, para inspeccionar el incremento y adaptar el Product Backlog en caso de que sea necesario. Es una gran oportunidad para poder recibir feedback sobre el desarrollo del producto.
+* El Product Owner se encargó de organizar e invitar a la reunión a todo el equipo Scrum.
+* El Product Owner explicó qué items del Product Backlog han sido finalizados, y cuáles no.
+* El equipo de desarrollo se encargó de hacer la demostración del incremento terminado durante el Sprint.
+* El Product Owner comentó sobre el estado del Product Backlog, ya que se incluyeron las historias de uso.
+* Se realizó una review del proyecto, y se decidió qué es lo siguiente que se haría. En base a esto, el Product Owner se encargó de reorganizar el Product Backlog, añadiendo las actividades culminadas y los comentarios pertinentes.
+* Se hizo una review sobre tiempos, presupuesto y alcance del proyecto para futuros Sprints. 
+### PRUEBAS DE FUNCIONAMIENTO
+<br />
+Para la prueba de funcionamiento de la validación desde el uso de funciones de javascript, notamos que al ingresar incorrectamente la contraseña, ya sea que se exceda el límite, sean menos caracteres, no se use al menos una mayúscula o minúscula o se omitan el ingreso de un número, o uso de caracteres especiales, en todos esos casos, se muestra por el navegador el mensaje de error, teniendo que corregir el dato para avanzar.
+
+![]()
+
+Para la validación del teléfono, notamos que al ingresar incorrectamente el dato, ya sea que se exceda el límite, sean menos números, o se llegue a usar letras, en todos esos casos, se muestra por el navegador el mensaje de error, teniendo que corregir el dato para avanzar.
+
+![]()
+![]()
 
 ## SPRINT PLANNING (SPRINT 2)
 <br />
