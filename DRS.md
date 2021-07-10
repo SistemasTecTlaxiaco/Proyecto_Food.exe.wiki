@@ -18,12 +18,12 @@
 
 # LISTA DE FIGURAS
 <br />
-* <br />
-* <br />
-* <br />
-* <br />
-* <br />
-* <br />
+* Ilustración 1 Definicion de actores <br />
+* Ilustración 2 Actores <br />
+* Ilustración 3 Caso de uso del usuario <br />
+* Ilustración 4 Casos de uso del sistema <br />
+* Ilustración 5 Requisitos no funcionales<br />
+* Ilustración 6 Matriz de rastreabilidad<br />
 
 ***
 
@@ -86,6 +86,10 @@ _Del administrador del establecimiento:_
 
 ***
 # DEFINICION DE ACTORES <br/>
+![](https://github.com/SistemasTecTlaxiaco/Fundamentos-Ing.-Software/blob/master/definicion%20de%20actores.png)
+_Ilustración 1: Definición de actores_
+![](https://github.com/SistemasTecTlaxiaco/Fundamentos-Ing.-Software/blob/master/definicion%20de%20actores%202.png)
+_Ilustración 2: Actores_
 
 ***
 # CASO DE USOS <br />
@@ -95,11 +99,13 @@ A continuación se muestra la esquematización de casos de usos considerados dur
 
 ![](https://github.com/SistemasTecTlaxiaco/Fundamentos-Ing.-Software/blob/984e3384d93b471008b2e6f9cca058c72ffeb935/CASO%20USO%201.png)
 ![](https://github.com/SistemasTecTlaxiaco/Fundamentos-Ing.-Software/blob/984e3384d93b471008b2e6f9cca058c72ffeb935/CASO%20USO%202.png)
-_Figura 4: Casos de usos del usuario._
+_Ilustración 3: Casos de usos del usuario_
+
 ## CASOS DE USO DEL SISTEMA
 </br>
 
 ![](https://github.com/SistemasTecTlaxiaco/Fundamentos-Ing.-Software/blob/43c0731e12e110c63bd1f69f812711163dac4756/CASO%20USO%203.png)
+_Ilustración 4: Casos de usos del sistema_
 
 ***
 # REQUISITOS NO FUNCIONALES<br />
@@ -132,7 +138,8 @@ Compatible con los navegadores web: Chrome, Firefox, Internet Explorer.
 Requiere acceso a un celular, tableta o dispositivo con escáner de código de barras.
 
 ![Requisitos no funcionales](https://github.com/SistemasTecTlaxiaco/Fundamentos-Ing.-Software/blob/984e3384d93b471008b2e6f9cca058c72ffeb935/RNF.png)
-
+_Ilustración 5: Requisitos no funcionales_
 ***
 # MATRIZ DE RASTREABILIDAD<br />
 ![MATRIZ DE RASTREABILIDAD DE OBJETIVOS](https://github.com/SistemasTecTlaxiaco/Fundamentos-Ing.-Software/blob/8176b36fdd4fcea8d8d0633e7622d00526a246e8/MATRIZ%20RASTREABILIDAD.png)
+_Ilustración 6: Matriz de rastreabilidad_
