@@ -287,18 +287,18 @@ Para la validación del teléfono, notamos que al ingresar incorrectamente el da
 <br />
 Para la siguiente reunión se volvió a requisitar el formato para llevar un registro del sprint. Se definió el objetivo o meta del encuentro.
 
-![]()
+![](https://github.com/SistemasTecTlaxiaco/Fundamentos-Ing.-Software/blob/master/SPRINT%20PLANNING%20(SPRINT%202).png)
 ## SPRINT BACKLOG (SPRINT 2)
 <br />
 La nueva historia sobre la que se trabajó fue la 3B encargada de la configuración del establecimiento, se desglosaron las tareas relacionadas y se designó al responsable por actividad
 
-![]()
+![](https://github.com/SistemasTecTlaxiaco/Fundamentos-Ing.-Software/blob/master/SPRINT%20BACKLOG%20(SPRINT%202).png)
 ### EVIDENCIAS DE REUNION REALIZADA PARA EL SPRINT 2
 <br />
 En esta segunda reunión se trataron los puntos del sprint 2 y se fue avanzando colaborativamente a través de la videollamada.
 
-![]()
-![]()
+![](https://github.com/SistemasTecTlaxiaco/Fundamentos-Ing.-Software/blob/master/EVIDENCIAS%20DE%20REUNION%20REALIZADA%20PARA%20EL%20SPRINT%202.jpg)
+![](https://github.com/SistemasTecTlaxiaco/Fundamentos-Ing.-Software/blob/master/EVIDENCIAS%20DE%20REUNION%20REALIZADA%20PARA%20EL%20SPRINT%202%202.jpg)
 ## MOCKUPS RESULTANTES DEL SPRINT 2
 <br />
 En este desglose de actividades nos centramos en el registro del establecimiento, considerando la interfaz con los campos para inicio de sesión, la interfaz con campos para el registro, la validación correspondiente desde javascript y desde la base de datos.
@@ -307,13 +307,13 @@ En este desglose de actividades nos centramos en el registro del establecimiento
 * La otra opción es registrarse.
 * Se conserva la imagen de fondo, el logo lateral y el pie de la página con datos sobre la plataforma.
 
-![]()
+![](https://github.com/SistemasTecTlaxiaco/Fundamentos-Ing.-Software/blob/master/MOCKUPS%20RESULTANTES%20DEL%20SPRINT%202.jpg)
 En la segunda ventana se muestra el formulario para registro de un establecimiento donde se solicitan los datos del lugar con el que se registrará: el nombre, contraseña, teléfono, ubicación y archivo comprobatorio.
 Al dar click en el botón de ubicar, se obtienen los datos en coordenadas (latitud y longitud) para almacenarlo.
 Al seleccionar el botón “Registrar” se mandan los datos a la base de datos para su inserción.
 Se conserva la imagen de fondo, el logo lateral y el pie de la página con datos sobre la plataforma.
 
-![]()
+![](https://github.com/SistemasTecTlaxiaco/Fundamentos-Ing.-Software/blob/master/MOCKUPS%20RESULTANTES%20DEL%20SPRINT%202%202.jpg)
 ## CODIFICACIÓN
 <br />
 La página para inicio se sesión, solicita los campos: usuario y contraseña. Se ocupa un formulario donde al dar click en el botón de tipo input, se ocupan los datos con la página validar.php
