@@ -277,32 +277,86 @@ El Sprint Review es uno de los cinco eventos de Scrum, y ocurre en el final del 
 Para la prueba de funcionamiento de la validación desde el uso de funciones de javascript, notamos que al ingresar incorrectamente la contraseña, ya sea que se exceda el límite, sean menos caracteres, no se use al menos una mayúscula o minúscula o se omitan el ingreso de un número, o uso de caracteres especiales, en todos esos casos, se muestra por el navegador el mensaje de error, teniendo que corregir el dato para avanzar.
 
 ![]()
-
 Para la validación del teléfono, notamos que al ingresar incorrectamente el dato, ya sea que se exceda el límite, sean menos números, o se llegue a usar letras, en todos esos casos, se muestra por el navegador el mensaje de error, teniendo que corregir el dato para avanzar.
 
 ![]()
 ![]()
-
 ## SPRINT PLANNING (SPRINT 2)
 <br />
+Para la siguiente reunión se volvió a requisitar el formato para llevar un registro del sprint. Se definió el objetivo o meta del encuentro.
 
+![]()
 ## SPRINT BACKLOG (SPRINT 2)
 <br />
+La nueva historia sobre la que se trabajó fue la 3B encargada de la configuración del establecimiento, se desglosaron las tareas relacionadas y se designó al responsable por actividad
 
+![]()
 ### EVIDENCIAS DE REUNION REALIZADA PARA EL SPRINT 2
 <br />
+En esta segunda reunión se trataron los puntos del sprint 2 y se fue avanzando colaborativamente a través de la videollamada.
 
+![]()
+![]()
 ## MOCKUPS RESULTANTES DEL SPRINT 2
 <br />
+En este desglose de actividades nos centramos en el registro del establecimiento, considerando la interfaz con los campos para inicio de sesión, la interfaz con campos para el registro, la validación correspondiente desde javascript y desde la base de datos.
+* En la primera ventana se muestra el formulario para inicio de sesión donde se solicitan los datos del establecimiento con el que se registró: el usuario y la contraseña.
+* Al dar click en el botón de ingresar, se validan los datos desde javascript y se muestra un mensaje en caso de no cumplir con los requisitos.
+* La otra opción es registrarse.
+* Se conserva la imagen de fondo, el logo lateral y el pie de la página con datos sobre la plataforma.
 
+![]()
+En la segunda ventana se muestra el formulario para registro de un establecimiento donde se solicitan los datos del lugar con el que se registrará: el nombre, contraseña, teléfono, ubicación y archivo comprobatorio.
+Al dar click en el botón de ubicar, se obtienen los datos en coordenadas (latitud y longitud) para almacenarlo.
+Al seleccionar el botón “Registrar” se mandan los datos a la base de datos para su inserción.
+Se conserva la imagen de fondo, el logo lateral y el pie de la página con datos sobre la plataforma.
+
+![]()
 ## CODIFICACIÓN
 <br />
+La página para inicio se sesión, solicita los campos: usuario y contraseña. Se ocupa un formulario donde al dar click en el botón de tipo input, se ocupan los datos con la página validar.php
+Se ocupan los archivos previos para el encabezado y el pie de página encapsulándolo en un archivo php para llamarlos.
 
+![]()
+
+Para el registro del establecimiento se vuelve a importar la hoja de estilos y se emplean funciones del archivo javascript importado, por ejemplo, para validar datos y la geolocalización.
+Se ocupan los archivos previos para el encabezado y el pie de página encapsulándolo en un archivo php para llamarlos.
+
+![]()
+En el archivo .js o javascript se implementa la función de geolocalización. Obtiene la ubicación del dispositivo siempre que el usuario permita. Se obtienen los datos de latitud y longitud, mostrándolos y almacenándolos.
+
+![]()
+Dentro del mismo archivo javascript se implementa la función para validar los campos, para ello se usan las expresiones regualres:
+* Para el nombre se permite cualquier combinación de mayúsculas y minúsculas, de la A-Z, permite acentos y evade caracteres especiales o números.
+* Para la contraseña, ésta debe tener entre 8 y 16 caracteres; al menos una minúscula, una mayúscula y no puede tener otros símbolos o espacios.
+* Para el número de teléfono se debe incluir o no, el código del país, se pone por defecto en 052 que refiere a México, de ahí permite diez dígitos del número.
+
+![]()
+Se crea un archivo predeterminado para el encabezado, almacenándolo en la carpeta de vistas.
+Se mantiene el formato HTML con el encabezado que permite el lenguaje y justificación del contenido.
+Se ocupa la hoja de estilos css creada anteriormente y se coloca una sección en forma de lista con la única opción por ahora, de regresar a la página inicial.
+
+![]()
+Se crea un archivo predeterminado para el pie de página, almacenándolo en la carpeta de vistas. Se mantiene el formato HTML con el encabezado que permite el lenguaje y justificación del contenido. Se ocupa la hoja de estilos css creada anteriormente y se coloca una sección en forma de lista con las opciones de contacto y otras aún por definirse.
+
+![]()
 ## SPRINT REVIEW (SPRINT 2)
 <br />
+El Product Owner se encargó de organizar e invitar a la reunión a todo el equipo Scrum, se explicó qué items del Product Backlog habían sido finalizados, y cuáles no. El equipo de desarrollo se encargó de hacer la demostración del incremento terminado durante el Sprint. El Product Owner comentó sobre el estado del Product Backlog, ya que se terminó de cumplir con la historia de uso 1A. Se realizó una review del proyecto, y se decidió qué es lo siguiente que se haría. En base a esto, el Product Owner se encargó de reorganizar el Product Backlog, añadiendo las actividades culminadas y los comentarios pertinentes ya que se tuvieron algunos detalles. Se añadió una nueva actividad a resolver en el product backlog, mismo que se tratará en el siguiente sprint.
 
 ### PRUEBAS DE FUNCIONAMIENTO
 <br />
+Para la prueba de funcionamiento se emplea la ventana de inicio de sesión, donde al ingresar correctamente los datos, no muestra ningún mensaje, aunque en este punto aún no se realiza la conexión por lo que no realiza ninguna acción.
+En el caso de la contraseña no muestra los caracteres introducidos.
 
+![]()
+Para la prueba de funcionamiento de la validación desde el uso de funciones de javascript, notamos que al ingresar incorrectamente la contraseña, ya sea que se exceda el límite, sean menos caracteres, no se use al menos una mayúscula o minúscula o se omitan el ingreso de un número, o uso de caracteres especiales, en todos esos casos, se muestra por el navegador el mensaje de error, teniendo que corregir el dato para avanzar.
+
+![]()
+En el caso del teléfono, notamos que al ingresar incorrectamente el dato, ya sea que se exceda el límite, sean menos números, o se llegue a usar letras, en todos esos casos, se muestra por el navegador el mensaje de error, teniendo que corregir el dato para avanzar.
+
+![]()
 ## RESULTADOS Y CONCLUSIÓN
 <br />
+Al final de los dos Sprint lograron cumplirse los objetivos de cada uno, donde cada integrante del equipo se encargó de cierta tarea en específico y tal como lo previsto, se ocuparon recursos previos como requisitos funcionales y no funcionales, para generar las historias de uso y así poder establecer una pila de trabajo, se implementó, además, el modelo vista controlador para la correcta separación del código en tres capas diferentes, acotadas por su responsabilidad, en lo que se llaman Modelos, Vistas y Controladores. Lo anterior mejoró la administración de cambios y volvió más dinámico al código. El login se creó con éxito para cada uno de nuestros clientes objetivos; el establecimiento, por una parte, y el comensal por otra, dejando abierta la posibilidad de entrar a la página sin previo registro solo para explorar las opciones de forma rápida. Se respetaron la paleta de colores y diseño aprobado por el cliente con anterioridad. Se cumplió también el objetivo de diseñar el frontend, ya que éste consistió en la conversión de datos en una interfaz gráfica para que el usuario pueda ver e interactuar con la información de forma digital usando HTML, CSS y JavaScript.
+Se empleó de forma eficiente la metodología SCRUM, ya que las actividades se asignaron a cada integrante con base en su rol, se fueron calculando los tiempos y herramientas necesarias a través de los sprints y lograron resolverse algunos inconvenientes.
