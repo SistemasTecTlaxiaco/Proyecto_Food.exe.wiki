@@ -86,7 +86,7 @@ _Del administrador del establecimiento:_
 
 ***
 # DEFINICION DE ACTORES <br/>
-![](https://github.com/SistemasTecTlaxiaco/Fundamentos-Ing.-Software/blob/master/definicion%20de%20actores.png)
+![](https://github.com/SistemasTecTlaxiaco/Fundamentos-Ing.-Software/blob/master/definicion%20de%20actores.png)<br/>
 _Ilustración 1: Definición de actores_
 ![](https://github.com/SistemasTecTlaxiaco/Fundamentos-Ing.-Software/blob/master/definicion%20de%20actores%202.png)
 _Ilustración 2: Actores_
@@ -139,6 +139,7 @@ Requiere acceso a un celular, tableta o dispositivo con escáner de código de b
 
 ![Requisitos no funcionales](https://github.com/SistemasTecTlaxiaco/Fundamentos-Ing.-Software/blob/984e3384d93b471008b2e6f9cca058c72ffeb935/RNF.png)
 _Ilustración 5: Requisitos no funcionales_
+
 ***
 # MATRIZ DE RASTREABILIDAD<br />
 ![MATRIZ DE RASTREABILIDAD DE OBJETIVOS](https://github.com/SistemasTecTlaxiaco/Fundamentos-Ing.-Software/blob/8176b36fdd4fcea8d8d0633e7622d00526a246e8/MATRIZ%20RASTREABILIDAD.png)
