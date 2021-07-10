@@ -274,11 +274,15 @@ El Sprint Review es uno de los cinco eventos de Scrum, y ocurre en el final del 
 <br />
 Para la prueba de funcionamiento de la validación desde el uso de funciones de javascript, notamos que al ingresar incorrectamente la contraseña, ya sea que se exceda el límite, sean menos caracteres, no se use al menos una mayúscula o minúscula o se omitan el ingreso de un número, o uso de caracteres especiales, en todos esos casos, se muestra por el navegador el mensaje de error, teniendo que corregir el dato para avanzar.
 
-![]()
+![](https://github.com/SistemasTecTlaxiaco/Fundamentos-Ing.-Software/blob/master/PRUEBAS%20DE%20FUNCIONAMIENTO.jpg)
 Para la validación del teléfono, notamos que al ingresar incorrectamente el dato, ya sea que se exceda el límite, sean menos números, o se llegue a usar letras, en todos esos casos, se muestra por el navegador el mensaje de error, teniendo que corregir el dato para avanzar.
-
-![]()
-![]()
+<br />
+![](https://github.com/SistemasTecTlaxiaco/Fundamentos-Ing.-Software/blob/master/PRUEBAS%20DE%20FUNCIONAMIENTO%203.jpg)
+<br />
+![](https://github.com/SistemasTecTlaxiaco/Fundamentos-Ing.-Software/blob/master/PRUEBAS%20DE%20FUNCIONAMIENTO%204.jpg)
+<br />
+![](https://github.com/SistemasTecTlaxiaco/Fundamentos-Ing.-Software/blob/master/PRUEBAS%20DE%20FUNCIONAMIENTO%205.jpg)
+<br />
 ## SPRINT PLANNING (SPRINT 2)
 <br />
 Para la siguiente reunión se volvió a requisitar el formato para llevar un registro del sprint. Se definió el objetivo o meta del encuentro.
