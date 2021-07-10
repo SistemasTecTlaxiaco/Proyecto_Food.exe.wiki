@@ -95,7 +95,7 @@ A continuación se muestra la esquematización de casos de usos considerados dur
 
 ![](https://github.com/SistemasTecTlaxiaco/Fundamentos-Ing.-Software/blob/984e3384d93b471008b2e6f9cca058c72ffeb935/CASO%20USO%201.png)
 ![](https://github.com/SistemasTecTlaxiaco/Fundamentos-Ing.-Software/blob/984e3384d93b471008b2e6f9cca058c72ffeb935/CASO%20USO%202.png)
-
+_Figura 4: Casos de usos del usuario._
 ## CASOS DE USO DEL SISTEMA
 </br>
 
