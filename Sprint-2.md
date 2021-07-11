@@ -11,7 +11,14 @@
 * MOCKUPS <br />
 * CODIFICACIÓN	<br />
 * PRUEBAS DEL FUNCIONAMIENTO <br />
-
+* SPRINT PLANNING (SPRINT 2)  <br />
+* SPRINT BACKLOG (SPRINT 2) <br />
+* MOCKUPS RESULTANTES DEL SPRINT 2 <br />
+* Descargar e instalación de GIT <br />
+* Alojamiento del repositorio <br />
+* Código GIT utilizado  <br />
+* Presentación y validación del prototipo en una o varias reuniones hasta confirmar la funcionalidad que necesita el cliente <br />
+* CONCLUSIÓN Y RESULTADOS <br />
 ***
 #LISTA DE ILUSTRACIONES
 <br/>
@@ -143,3 +150,8 @@ Para poder codificar el archivo que permita insertar un nuevo establecimiento a 
 *** 
 #PRUEBAS DEL FUNCIONAMIENTO <br />
 Para corroborar que lo anterior funcione correctamente, es necesario cargar la ventana de registro del establecimiento. Ingresamos los datos correspondientes y presionamos sobre el botón “Registrar”. Posteriormente, se muestra un mensaje en pantalla indicando que los datos son correctos y fueron registrados en la base de datos.
+
+*** 
+#PRUEBAS DEL FUNCIONAMIENTO <br /> 
+#PRUEBAS DEL FUNCIONAMIENTO <br /> 
+#PRUEBAS DEL FUNCIONAMIENTO <br /> 
