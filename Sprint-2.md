@@ -91,24 +91,78 @@ con él cliente.
 ***
 #DISEÑO DE BASE DE DATOS<br />
 Para poder crear la base de datos, fue necesario utilizar las herramientas de gestión de bases de datos que Xampp ofrece, tal es el caso de MySQL.<br/>
-![]()
-![]()
-![]()
-![]()
-![]()
-![]()
-![]()
-![]()
-![]()
-![]()
-![]()
-![]()
-![]()
-![]()
-![]()
-![]()
-![]()
-![]()
+Antes de comenzar es necesario iniciar los servicios de Apache y MySQL para poder tener acceso a las diversas herramientas que el servidor independiente Xampp nos ofrece.<br/>
+
+![](https://github.com/SistemasTecTlaxiaco/Fundamentos-Ing.-Software/blob/master/Db.jpg)
+
+A continuación, se muestran las tablas contenidas en la base de datos empleada. Cada tabla cumple con una función específica dentro del sistema.
+
+![](https://github.com/SistemasTecTlaxiaco/Fundamentos-Ing.-Software/blob/master/Db2.jpg)
+
+La estructura de las tablas es simple, se tiene el nombre de la tabla con sus campos correspondientes, así como el tipo de dato que estos admiten. Esto fue definido en prácticas anteriores, con la finalidad de evitar inconsistencia de datos almacenados en la base de datos. También, en las ilustraciones que se muestran a continuación se observan las llaves primarias y foráneas de cada tabla, junto a las columnas que albergan este campo, con su respectiva cardinalidad.
+
+![](https://github.com/SistemasTecTlaxiaco/Fundamentos-Ing.-Software/blob/master/Db3.jpg)
+
+En esta tabla se registran todos los datos del cliente, para que de esta forma pueda tener acceso a la información del establecimiento
+
+![](https://github.com/SistemasTecTlaxiaco/Fundamentos-Ing.-Software/blob/master/Db4.jpg)
+
+Aquí se registrarán los datos pertenecientes a las compras realizadas por los clientes.
+
+![](https://github.com/SistemasTecTlaxiaco/Fundamentos-Ing.-Software/blob/master/Db5.jpg)
+
+En esta	parte	se almacenan datos relacionados al establecimiento.
+
+![](https://github.com/SistemasTecTlaxiaco/Fundamentos-Ing.-Software/blob/master/Db6.jpg)
+
+Aquí se almacenan los datos referentes a la cuenta.
+
+![](https://github.com/SistemasTecTlaxiaco/Fundamentos-Ing.-Software/blob/master/Db7.jpg)
+
+En esta parte se almacenarán los detalles del pedido.
+
+![](https://github.com/SistemasTecTlaxiaco/Fundamentos-Ing.-Software/blob/master/Db8.jpg)
+
+En esta ventana se almacenan todos los datos necesarios del establecimiento para que el cliente tenga más conocimientos sobre ellos, como, por ejemplo, el horario de trabajo.
+
+![](https://github.com/SistemasTecTlaxiaco/Fundamentos-Ing.-Software/blob/master/Db9.jpg)
+
+Aquí se almacenarán los datos referentes a el menú del establecimiento.
+
+![](https://github.com/SistemasTecTlaxiaco/Fundamentos-Ing.-Software/blob/master/Db10.jpg)
+
+En esta parte se almacenarán los datos referentes a las ofertas que ofrece el establecimiento.
+
+![](https://github.com/SistemasTecTlaxiaco/Fundamentos-Ing.-Software/blob/master/Db11.jpg)
+
+En esta tabla se almacenarán los datos con referencia al pago del pedido.
+
+![](https://github.com/SistemasTecTlaxiaco/Fundamentos-Ing.-Software/blob/master/Db12.jpg)
+
+En esta tabla se almacenarán los datos referentes al pedido.
+
+![](https://github.com/SistemasTecTlaxiaco/Fundamentos-Ing.-Software/blob/master/Db13.jpg)
+
+En esta tabla se almacenarán los datos referentes a las redes sociales.
+
+![](https://github.com/SistemasTecTlaxiaco/Fundamentos-Ing.-Software/blob/master/Db14.jpg)
+
+Estructura tabla platillos.
+
+![](https://github.com/SistemasTecTlaxiaco/Fundamentos-Ing.-Software/blob/master/Db15.jpg)
+
+Estructura tabla tipo_menu.
+
+![](https://github.com/SistemasTecTlaxiaco/Fundamentos-Ing.-Software/blob/master/Db16.jpg)
+
+En esta tabla se almacenarán los datos referentes a la ubicación del establecimiento.
+
+![](https://github.com/SistemasTecTlaxiaco/Fundamentos-Ing.-Software/blob/master/Db17.jpg)
+
+
+![](https://github.com/SistemasTecTlaxiaco/Fundamentos-Ing.-Software/blob/master/Db18.jpg)
+
+
 ***
 #PRODUCT BACKLOG <br/>
 El Product Backlog o pila de producto en un proyecto que sigue la metodología Scrum consiste en una lista con todos los requerimientos iniciales del producto que 
@@ -151,7 +205,42 @@ Para poder codificar el archivo que permita insertar un nuevo establecimiento a 
 #PRUEBAS DEL FUNCIONAMIENTO <br />
 Para corroborar que lo anterior funcione correctamente, es necesario cargar la ventana de registro del establecimiento. Ingresamos los datos correspondientes y presionamos sobre el botón “Registrar”. Posteriormente, se muestra un mensaje en pantalla indicando que los datos son correctos y fueron registrados en la base de datos.
 
-*** 
-#PRUEBAS DEL FUNCIONAMIENTO <br /> 
-#PRUEBAS DEL FUNCIONAMIENTO <br /> 
-#PRUEBAS DEL FUNCIONAMIENTO <br /> 
+# SPRINT PLANNING (SPRINT 2)  <br />
+Para la siguiente reunión se volvió a rellenar el formato para llevar un registro del sprint. Se definió el objetivo o meta del encuentro. <br />
+Es importante mencionar que la reunión para planear este Sprint se realizó mediante la plataforma de Microsoft Temas. <br />
+![]()
+***
+# SPRINT BACKLOG (SPRINT 2) <br />
+La nueva historia sobre la que se trabajó fue la 3B encargada de la configuración del establecimiento, se desglosaron las tareas relacionadas y se designó al responsable por actividad. <br />
+![]()
+
+***
+# MOCKUPS RESULTANTES DEL SPRINT 2 <br />
+Git es un software de control de versiones gratis y de código abierto. Fue creado por Linus Torvalds en 2005. Esta herramienta es un sistema de control de versiones que fue inicialmente desarrollado para trabajar con varios desarrolladores en el núcleo de Linux.
+Además, los requerimientos en este tipo de proyectos cambian constantemente. Así que un sistema de control de versiones permite a los desarrolladores revertir y regresar a una versión anterior de su código.
+El sistema de ramas en Git permite a los desarrolladores trabajar individualmente en una tarea (Por ejemplo: una rama -> una tarea O una Rama -> un desarrollador). Básicamente, se puede pensar en Git como una aplicación de software pequeña que controla tu código base, si eres un desarrollador.
+Si queremos empezar a usar Git, necesitamos saber dónde alojar nuestros repositorios.
+Un repositorio (o "Repo" para abreviar) es un proyecto que contiene múltiples archivos. En nuestro caso un repositorio contendrá archivos basados en código. Hay dos maneras en que se pueden alojar los repositorios. Uno es en línea (en la nube) y la segunda es fuera de línea (auto-instalado en tu servidor).
+Hay tres servicios de alojamiento popular de Git: GitHub (propiedad de Microsoft), GitLab (propiedad de GitLab) y BitBucket. Usaremos GitHub como nuestro servicio de alojamiento.
+Antes de usar Git debemos saber por qué lo necesitamos.
+![]()
+
+***
+# Descargar e instalación de GIT <br />
+Debido a que el Command Prompt (o consola de Windows) no es muy amigable y no soporta comandos de Unix, la web de Git nos proporciona una herramienta muy buena llamada Git Bash y que nos permitirá escribir comandos como si estuviésemos en Linux o Mac OS X.
+Para empezar, entra a la página de Git, darle click al botón de Downloads for Windows.
+
+Una vez descargada, dale click al archivo con el formato Git- version.exe. Al inicio preguntará por permisos para ejecutar el instalador, a lo cual debemos responder que sí, seleccionaremos only show new options para una instalación rápida.
+
+Al finalizar la instalación, nos dará la opción de abrir Git Bash para finalizar y ésta será la terminal que usaremos para ingresar comandos Unix y de Git sobre todo
+
+***
+# Alojamiento del repositorio <br />
+En esta ocasión trabajaremos en el proyecto localmente y después crear el repositorio en GitHub y enviarlo a remate esto permite hacer un nuevo repositorio de un folder existente en nuestra computadora y enviarlo a GitHub. El proyecto se encuentra en nuestra computadora y lo convertiremos en un repositorio en GitHub.
+***
+# Código GIT utilizado  <br />
+***
+# Presentación y validación del prototipo en una o varias reuniones hasta confirmar la funcionalidad que necesita el cliente <br />
+***
+# CONCLUSIÓN Y RESULTADOS <br />
+
