@@ -172,6 +172,7 @@ que se van a realizar para la ejecución de cada requisito. Tareas que se organi
 estimación del tiempo en la que cada tarea se va a desarrollar y el valor que cada una le da al producto.
 A partir de las historias de uso, se generó el producto backlog, del que nos basaremos para ir retomando las actividades en los sprints. Aquí se listan por prioridad 
 para generar la pila de pendientes según ese criterio. <br/>
+
 ![](https://github.com/SistemasTecTlaxiaco/Fundamentos-Ing.-Software/blob/master/PRODUCT%20BACKLOG.png)
 
 ***
@@ -183,6 +184,7 @@ Para esta ocasión, en el sprint 5 se describe el sprint goal, sprint backlog y 
 desglosando las actividades que conlleva su realización.
 
 ![](https://github.com/SistemasTecTlaxiaco/Fundamentos-Ing.-Software/blob/master/SPRINT%20PLANNING%20(SPRINT%201).png)
+
 ![](https://github.com/SistemasTecTlaxiaco/Fundamentos-Ing.-Software/blob/master/SPRINT%20PLANNING%20(SPRINT%201)%202.png)
 
 ***
@@ -191,31 +193,56 @@ En este apartado, se definio la manera en la que se realizaran las actividades p
 asignando a su vez el estado de cada una de estas, también se establece el integrante responsable de cada actividad y la sección a la que pertenece.</br>
 
 ![](https://github.com/SistemasTecTlaxiaco/Fundamentos-Ing.-Software/blob/master/SPRINT%20BACKLOG%20(SPRINT%201).png)
+
 ![](https://github.com/SistemasTecTlaxiaco/Fundamentos-Ing.-Software/blob/master/SPRINT%20BACKLOG%20(SPRINT%202).png)
 
 ***
 #MOCKUPS <br />
 Para poder cumplir con todas las actividades definidas para este sprint, se crearon las tablas para almacenar los datos del establecimiento. 
-La tabla principal que alberga estos datos es la tabla “establecimiento”, la cual, almacenada el id del establecimiento, el nombre, el teléfono, la contraseña, el 
-doc_valida, el horario y el usuario. Para el campo id_establecimiento se estableció el tipo de dato int, y los campos restantes son de tipo String. Como llave primaria 
+La tabla principal que alberga estos datos es la tabla “establecimiento”, la cual, almacenada el id del establecimiento, el nombre, el teléfono, la contraseña, el doc_valida, el horario y el usuario. Para el campo id_establecimiento se estableció el tipo de dato int, y los campos restantes son de tipo String. Como llave primaria 
 se definió el campo id_establecimiento.</br>
+
+![](https://github.com/SistemasTecTlaxiaco/Fundamentos-Ing.-Software/blob/master/MOCKUPS%20RESULTANTES%20SPRINT%201.png)
+
+La segunda tabla que interactúa con los datos del comensal es la tabla “compra”. Aquí se alberga de manera general los datos relacionados con las compras realizadas, y para ello, se requiere de los datos del cliente. Esta tabla emplea cuatro campos: id_compra, id_cliente, id_establecimiento y id_pedido. Es importante mencionar que esta tabla únicamente acepta datos de tipo entero. El campo id_compra está definido como llave primaria de la tabla, los campos restantes, tomando en cuenta el campo id_cliente son llaves foráneas.
+
+![](https://github.com/SistemasTecTlaxiaco/Fundamentos-Ing.-Software/blob/master/MOCKUPS%20RESULTANTES%20SPRINT%201%202.png)
+
+La tabla “cuenta_con”, al igual que la anterior almacena los datos del comensal. Esta tabla contiene cuatro campos: id_cuenta, id_red, id_cliente y fecha_acc. Los tres primeros campos admiten datos de tipo numérico, mientras que el campo date almacena datos de tipo date. El campo id_cuenta está definido como llave primaria de la tabla, y los campos id_cliente y id_red son llaves foráneas, permitiendo concatenar los datos de tablas externas.
+
+![](https://github.com/SistemasTecTlaxiaco/Fundamentos-Ing.-Software/blob/master/MOCKUPS%20RESULTANTES%20SPRINT%201%203.png)
 
 ***
 #CODIFICACIÓN	<br />
 Para poder codificar el archivo que permita insertar un nuevo establecimiento a la base de datos se utilizó la herramienta Visual Studio Code. Aquí se declaran las variables que almacenaran los datos del registro, tales como usuario, contraseña, teléfono y archivo. Se define el método de arranque y se incluye la línea de código que permite realizar la conexión con la base de datos. Si los datos registrados son incorrectos, se muestra un error y se carga la página de registro, de lo contrario, de haberse realizado exitosamente el registro se redireccionará al establecimiento de manera automática a la página de inicio del establecimiento.<br>
 
+![](https://github.com/SistemasTecTlaxiaco/Fundamentos-Ing.-Software/blob/master/NewCODIFICACI%C3%93N.png)
+
+Para validar que el establecimiento ya se encuentre registrado en la base de datos se emplea el siguiente código, en donde se utiliza el usuario y contraseña para comprobar el registro en la base de datos. Se vuelve a invocar la conexión con la base de datos. Posteriormente se realiza una consulta tomando en cuenta los parámetros de usuario y contraseña para saber si los datos se encuentran en la tabla correspondiente. Si existen coincidencias con los datos almacenados, se redirigirá al establecimiento a su perfil correspondiente, de lo contrario se retornará a la página de inicio, mostrando a su vez un error en donde se especifica que el establecimiento no se encuentra registrado.
+
+![](https://github.com/SistemasTecTlaxiaco/Fundamentos-Ing.-Software/blob/master/NewCODIFICACI%C3%93N%202.jpg)
+
 *** 
 #PRUEBAS DEL FUNCIONAMIENTO <br />
 Para corroborar que lo anterior funcione correctamente, es necesario cargar la ventana de registro del establecimiento. Ingresamos los datos correspondientes y presionamos sobre el botón “Registrar”. Posteriormente, se muestra un mensaje en pantalla indicando que los datos son correctos y fueron registrados en la base de datos.
 
+![](https://github.com/SistemasTecTlaxiaco/Fundamentos-Ing.-Software/blob/master/PRUEBAS%20DE%20FUNCIONAMIENTO.jpg)
+
+Cargamos la base de datos, y nos dirigimos a la tabla “establecimiento”, ya que esta es la que almacena los datos de registro del establecimiento. Como se observa en la siguiente ilustración, el registro del establecimiento se realizó de manera exitosa.
+
+![](https://github.com/SistemasTecTlaxiaco/Fundamentos-Ing.-Software/blob/master/PRUEBAS%20DE%20FUNCIONAMIENTO%202.jpg)
+![](https://github.com/SistemasTecTlaxiaco/Fundamentos-Ing.-Software/blob/master/PRUEBAS%20DE%20FUNCIONAMIENTO%203.jpg)
+
 # SPRINT PLANNING (SPRINT 2)  <br />
 Para la siguiente reunión se volvió a rellenar el formato para llevar un registro del sprint. Se definió el objetivo o meta del encuentro. <br />
 Es importante mencionar que la reunión para planear este Sprint se realizó mediante la plataforma de Microsoft Temas. <br />
-![]()
+
+![](https://github.com/SistemasTecTlaxiaco/Fundamentos-Ing.-Software/blob/master/SPRINT%20PLANNING%20(SPRINT%202).png)
+![](https://github.com/SistemasTecTlaxiaco/Fundamentos-Ing.-Software/blob/master/SPRINT%20PLANNING%20(SPRINT%201)%202.jpg)
 ***
 # SPRINT BACKLOG (SPRINT 2) <br />
 La nueva historia sobre la que se trabajó fue la 3B encargada de la configuración del establecimiento, se desglosaron las tareas relacionadas y se designó al responsable por actividad. <br />
-![]()
+![](https://github.com/SistemasTecTlaxiaco/Fundamentos-Ing.-Software/blob/master/SPRINT%20REVIEW%20(SPRINT%202)%203.jpg)
 
 ***
 # MOCKUPS RESULTANTES DEL SPRINT 2 <br />
@@ -226,7 +253,7 @@ Si queremos empezar a usar Git, necesitamos saber dónde alojar nuestros reposit
 Un repositorio (o "Repo" para abreviar) es un proyecto que contiene múltiples archivos. En nuestro caso un repositorio contendrá archivos basados en código. Hay dos maneras en que se pueden alojar los repositorios. Uno es en línea (en la nube) y la segunda es fuera de línea (auto-instalado en tu servidor).
 Hay tres servicios de alojamiento popular de Git: GitHub (propiedad de Microsoft), GitLab (propiedad de GitLab) y BitBucket. Usaremos GitHub como nuestro servicio de alojamiento.
 Antes de usar Git debemos saber por qué lo necesitamos.
-![]()
+![](https://github.com/SistemasTecTlaxiaco/Fundamentos-Ing.-Software/blob/master/GIT%20CON%20INCIDENCIAS.jpg)
 
 ***
 # Descargar e instalación de GIT <br />
@@ -242,8 +269,41 @@ Al finalizar la instalación, nos dará la opción de abrir Git Bash para finali
 En esta ocasión trabajaremos en el proyecto localmente y después crear el repositorio en GitHub y enviarlo a remate esto permite hacer un nuevo repositorio de un folder existente en nuestra computadora y enviarlo a GitHub. El proyecto se encuentra en nuestra computadora y lo convertiremos en un repositorio en GitHub.
 ***
 # Código GIT utilizado  <br />
+* Git init
+Comando que se utiliza una sola vez durante la configuración inicial de un repositorio nuevo. Al ejecutar este comando, se creará un nuevo subdirectorio. git en tu directorio de trabajo actual.
+* Git branch
+Las ramas (branch) son altamente importantes en el mundo de Git. Usando ramas, varios desarrolladores pueden trabajar en paralelo en el mismo proyecto simultáneamente. Podemos usar el comando git branch para crearlas, listarlas y eliminarlas.
+Creando una nueva rama: git branch <nombre-de-la-rama>
+* Git status
+El comando de git status nos da toda la información necesaria sobre la rama actual. Podemos encontrar información como:
+* Si la rama actual está actualizada
+* Si hay algo para confirmar, enviar o recibir (pull).
+* Si hay archivos en preparación (staged), sin preparación(unstaged) o que no están recibiendo seguimiento (untracked)
+* Si hay archivos creados, modificados o eliminados
+* Git add
+Cuando creamos, modificamos o eliminamos un archivo, estos cambios suceden en local y no se incluirán en el siguiente commit (a menos que cambiemos la configuración).
+Necesitamos usar el comando git add para incluir los cambios del o de los archivos en tu siguiente commit.
+•	Añadir un único archivo: git add <archivo>
+•	Añadir todo de una vez: git add.
+* Git commit
+Este sea quizás el comando más utilizado de Git. Una vez que se llega a cierto punto en el desarrollo, queremos guardar nuestros cambios (quizás después de una tarea o asunto específico).
+Git commit es como establecer un punto de control en el proceso de desarrollo al cual puedes volver más tarde si es necesario.
+También necesitamos escribir un mensaje corto para explicar qué hemos desarrollado o modificado en el código fuente. git commit -m "mensaje de confirmación"
+* Git push
+Después de haber confirmado tus cambios, el siguiente paso que quieres dar es enviar tus cambios al servidor remoto. Git push envía tus commits al repositorio remoto.
+ 
+git push <nombre-remoto> <nombre-de-tu-rama>
+De todas formas, si tu rama ha sido creada recientemente, puede que tengas que cargar y subir tu rama con el siguiente comando: git push --set-upstream <nombre- remoto> <nombre-de-tu-rama>
+
 ***
 # Presentación y validación del prototipo en una o varias reuniones hasta confirmar la funcionalidad que necesita el cliente <br />
+Para poder validar la funcionalidad del prototipo y comenzar con las siguientes fases del sistema, fue necesario realizar una reunión con el cliente y así, determinar si el sistema satisface las necesidades del cliente o usuario final. Dicha reunión se realizó mediante la plataforma Microsoft Teams y en conjunto con los integrantes del equipo y de la presencia del cliente se valoró el login diseñado.
 ***
 # CONCLUSIÓN Y RESULTADOS <br />
+El back end del sitio web consiste en un servidor, una aplicación y una base de datos. Se toman los datos, se procesa la información y se envía al usuario. Lo que hará que funcione correctamente esto se realizara n conjunto con el front end. El back end contiene la lógica de la aplicación que maneja los datos ya que es el que está de lado del servidor.
+El Back-End hace cosas que el usuario no ve a simple vista pero que son necesarias para que el sitio funcione de manera correcta, programa las funciones que tendrá el sitio, maneja las bases de datos, la optimización de recursos, vigila la seguridad del sitio, entre otras funciones.
+Estos servicios ofrecen grandes ventajas como seguridad, facilidad de integración y funcionalidades preestablecidas. Pero hay que tener en cuenta que es un servicio y cómo todo servicio hay que pagar.
+Es importante, que el login nos permite llevar el control del acceso al sistema mediante la identificación del usuario. El usuario puede hacer un login para tener acceso a la información del sistema y a sus diversas funcionalidades. De esta forma se puede autenticar al usuario y establecer un entorno inicial para el usuario.
+Por otra parte, la encriptación de los datos nos es útil ya que cifra la información que nos ayuda a que la información sea más segura. También existen algunos algoritmos de cifrado que pueden proporcionar un mecanismo para verificar la identidad de la persona que envía el mensaje. Además, existen algunos métodos de cifrado que pueden ayudar a documentos vinculados o transacciones con personal específico o sistemas de gestión. Pero, en general, se utiliza con mayor frecuencia para proteger las comunicaciones.
+
 
