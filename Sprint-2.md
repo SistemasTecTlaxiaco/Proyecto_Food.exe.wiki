@@ -172,23 +172,26 @@ que se van a realizar para la ejecución de cada requisito. Tareas que se organi
 estimación del tiempo en la que cada tarea se va a desarrollar y el valor que cada una le da al producto.
 A partir de las historias de uso, se generó el producto backlog, del que nos basaremos para ir retomando las actividades en los sprints. Aquí se listan por prioridad 
 para generar la pila de pendientes según ese criterio. <br/>
-![]()
-![]()
-![]()
-![]()
-![]()
+![](https://github.com/SistemasTecTlaxiaco/Fundamentos-Ing.-Software/blob/master/PRODUCT%20BACKLOG.png)
 
 ***
+
 #SPRINT PLANNING <br />
 Al inicio de cada Sprint se realiza una reunión en donde participan todos los integrantes del equipo Scrum para debatir puntos importantes del Sprint Planning. Aquí 
 se inspecciona el producto backlog, seleccionando a su vez los productos backlog Ítems con los que se va a trabajar durante el tiempo que dure el Sprint. 
 Para esta ocasión, en el sprint 5 se describe el sprint goal, sprint backlog y atributos relacionados retomando para este sprint las historias de uso 11A y 3B, 
 desglosando las actividades que conlleva su realización.
 
+![](https://github.com/SistemasTecTlaxiaco/Fundamentos-Ing.-Software/blob/master/SPRINT%20PLANNING%20(SPRINT%201).png)
+![](https://github.com/SistemasTecTlaxiaco/Fundamentos-Ing.-Software/blob/master/SPRINT%20PLANNING%20(SPRINT%201)%202.png)
+
 ***
 #SPRINT BLACKLOG <br />
 En este apartado, se definio la manera en la que se realizaran las actividades planteadas para poder cumplir con el sprint goal. Se comienza definiendo las tareas, 
 asignando a su vez el estado de cada una de estas, también se establece el integrante responsable de cada actividad y la sección a la que pertenece.</br>
+
+![](https://github.com/SistemasTecTlaxiaco/Fundamentos-Ing.-Software/blob/master/SPRINT%20BACKLOG%20(SPRINT%201).png)
+![](https://github.com/SistemasTecTlaxiaco/Fundamentos-Ing.-Software/blob/master/SPRINT%20BACKLOG%20(SPRINT%202).png)
 
 ***
 #MOCKUPS <br />
