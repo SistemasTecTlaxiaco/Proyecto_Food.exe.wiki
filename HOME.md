@@ -17,6 +17,13 @@ Bajo el argumento de que al venir de generaciones donde las redes sociales han a
 
 ![Logo temporal](https://github.com/SistemasTecTlaxiaco/Fundamentos-Ing.-Software/blob/545131c5935d6278d5eea894791bab2bb2ed8598/Logo%20temporal.jpeg)
 
+***
+
+### App 
+
+[App en Heroku](https://profood.herokuapp.com/)
+
+***
 ### Integrantes del equipo
 
 | Nombre del colaborador | Roles que desempeña |
