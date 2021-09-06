@@ -118,7 +118,7 @@ Con base en las platicas con el cliente y al visualizar los requerimientos docum
 
 
 ### Historias de uso del comensal
-![](https://github.com/SistemasTecTlaxiaco/Fundamentos-Ing.-Software/blob/master/1A.png)
+![](https://github.com/SistemasTecTlaxiaco/Fundamentos-Ing.-Software/blob/607080d2d0f7de1e356295846a822c8298a1d0fc/1A.png)
 ![](https://github.com/SistemasTecTlaxiaco/Fundamentos-Ing.-Software/blob/master/2A.png)
 ![](https://github.com/SistemasTecTlaxiaco/Fundamentos-Ing.-Software/blob/master/3A.png)
 ![](https://github.com/SistemasTecTlaxiaco/Fundamentos-Ing.-Software/blob/master/4A.png)
