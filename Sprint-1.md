@@ -119,24 +119,24 @@ Con base en las platicas con el cliente y al visualizar los requerimientos docum
 
 ### Historias de uso del comensal
 ![](https://github.com/SistemasTecTlaxiaco/Fundamentos-Ing.-Software/blob/607080d2d0f7de1e356295846a822c8298a1d0fc/1A.png)
-![](https://github.com/SistemasTecTlaxiaco/Fundamentos-Ing.-Software/blob/master/2A.png)
-![](https://github.com/SistemasTecTlaxiaco/Fundamentos-Ing.-Software/blob/master/3A.png)
-![](https://github.com/SistemasTecTlaxiaco/Fundamentos-Ing.-Software/blob/master/4A.png)
-![](https://github.com/SistemasTecTlaxiaco/Fundamentos-Ing.-Software/blob/master/5A.png)
-![](https://github.com/SistemasTecTlaxiaco/Fundamentos-Ing.-Software/blob/master/6A.png)
-![](https://github.com/SistemasTecTlaxiaco/Fundamentos-Ing.-Software/blob/master/7A.png)
-![](https://github.com/SistemasTecTlaxiaco/Fundamentos-Ing.-Software/blob/master/8A.png)
-![](https://github.com/SistemasTecTlaxiaco/Fundamentos-Ing.-Software/blob/master/9A.png)
-![](https://github.com/SistemasTecTlaxiaco/Fundamentos-Ing.-Software/blob/master/10A.png)
-![](https://github.com/SistemasTecTlaxiaco/Fundamentos-Ing.-Software/blob/master/11A.png)
-![](https://github.com/SistemasTecTlaxiaco/Fundamentos-Ing.-Software/blob/master/12A.png)
+![](https://github.com/SistemasTecTlaxiaco/Fundamentos-Ing.-Software/blob/607080d2d0f7de1e356295846a822c8298a1d0fc/2A.png)
+![](https://github.com/SistemasTecTlaxiaco/Fundamentos-Ing.-Software/blob/607080d2d0f7de1e356295846a822c8298a1d0fc/3A.png)
+![](https://github.com/SistemasTecTlaxiaco/Fundamentos-Ing.-Software/blob/607080d2d0f7de1e356295846a822c8298a1d0fc/4A.png)
+![](https://github.com/SistemasTecTlaxiaco/Fundamentos-Ing.-Software/blob/607080d2d0f7de1e356295846a822c8298a1d0fc/5A.png)
+![](https://github.com/SistemasTecTlaxiaco/Fundamentos-Ing.-Software/blob/607080d2d0f7de1e356295846a822c8298a1d0fc/6A.png)
+![](https://github.com/SistemasTecTlaxiaco/Fundamentos-Ing.-Software/blob/607080d2d0f7de1e356295846a822c8298a1d0fc/7A.png)
+![](https://github.com/SistemasTecTlaxiaco/Fundamentos-Ing.-Software/blob/607080d2d0f7de1e356295846a822c8298a1d0fc/8A.png)
+![](https://github.com/SistemasTecTlaxiaco/Fundamentos-Ing.-Software/blob/607080d2d0f7de1e356295846a822c8298a1d0fc/9A.png)
+![](https://github.com/SistemasTecTlaxiaco/Fundamentos-Ing.-Software/blob/607080d2d0f7de1e356295846a822c8298a1d0fc/10A.png)
+![](https://github.com/SistemasTecTlaxiaco/Fundamentos-Ing.-Software/blob/607080d2d0f7de1e356295846a822c8298a1d0fc/11A.png)
+![](https://github.com/SistemasTecTlaxiaco/Fundamentos-Ing.-Software/blob/607080d2d0f7de1e356295846a822c8298a1d0fc/12A.png)
 
 ### Historias de uso del establecimiento
-![](https://github.com/SistemasTecTlaxiaco/Fundamentos-Ing.-Software/blob/master/1B.png)
-![](https://github.com/SistemasTecTlaxiaco/Fundamentos-Ing.-Software/blob/master/2B.png)
-![](https://github.com/SistemasTecTlaxiaco/Fundamentos-Ing.-Software/blob/master/3B.png)
-![](https://github.com/SistemasTecTlaxiaco/Fundamentos-Ing.-Software/blob/master/4B.png)
-![](https://github.com/SistemasTecTlaxiaco/Fundamentos-Ing.-Software/blob/master/5B.png)
+![](https://github.com/SistemasTecTlaxiaco/Fundamentos-Ing.-Software/blob/607080d2d0f7de1e356295846a822c8298a1d0fc/1B.png)
+![](https://github.com/SistemasTecTlaxiaco/Fundamentos-Ing.-Software/blob/607080d2d0f7de1e356295846a822c8298a1d0fc/2B.png)
+![](https://github.com/SistemasTecTlaxiaco/Fundamentos-Ing.-Software/blob/607080d2d0f7de1e356295846a822c8298a1d0fc/3B.png)
+![](https://github.com/SistemasTecTlaxiaco/Fundamentos-Ing.-Software/blob/607080d2d0f7de1e356295846a822c8298a1d0fc/4B.png)
+![](https://github.com/SistemasTecTlaxiaco/Fundamentos-Ing.-Software/blob/607080d2d0f7de1e356295846a822c8298a1d0fc/5B.png)
 
 # PRODUCT BACKLOG
 <br />
