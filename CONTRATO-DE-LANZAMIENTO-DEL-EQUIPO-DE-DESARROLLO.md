@@ -1,27 +1,10 @@
+![Logo de contrato]( https://github.com/SistemasTecTlaxiaco/Fundamentos-Ing.-Software/blob/Recursos/Logo%20contraro.png)
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-CONTRATO DE DESARROLLO DE SOFTWARE 
-ENTRE 
-FOOD.EXE, TRABAJO COLABORATIVO DEL ITT
-Y
-WILFRIDO AMAYA HERNÁNDEZ 
+# CONTRATO DE DESARROLLO DE SOFTWARE 
+# ENTRE 
+# FOOD.EXE, TRABAJO COLABORATIVO DEL ITT
+# Y
+# WILFRIDO AMAYA HERNÁNDEZ 
 
 
 
