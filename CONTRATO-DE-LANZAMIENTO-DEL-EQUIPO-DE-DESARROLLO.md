@@ -202,7 +202,7 @@ Los integrantes involucrados durante el desarrollo del software:
 
 El presupuesto queda detallado en los siguientes conceptos y partidas:
 
-| ------------- | ------------- | ------------- |
+
 | Gastos de Personal  |  47%  |	MXN  |
 | Gastos por recursos tecnológicos  |	 28%  |	 MXN  |
 | Gastos por recursos físicos  |  3%  |  MXN  |
@@ -211,7 +211,7 @@ El presupuesto queda detallado en los siguientes conceptos y partidas:
 | ------------- | ------------- | ------------- |
 
 
-| ------------- | ------------- | ------------- |
+
 | Gastos de Personal  |  $135,000  |  MXN  |
 | Gastos por recursos tecnológicos  |  $80,000  |  MXN  |
 | Gastos por recursos físicos  |  $10,000  |  MXN  |
