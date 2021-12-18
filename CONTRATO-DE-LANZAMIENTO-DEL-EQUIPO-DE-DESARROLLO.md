@@ -207,6 +207,7 @@ El presupuesto queda detallado en los siguientes conceptos y partidas:
 | Gastos por recursos tecnológicos  |	 28%  |	 MXN  |
 | Gastos por recursos físicos  |  3%  |  MXN  |
 | Gastos por servicios públicos  |  3%  |  MXN  |
+| ------------- | ------------- | ------------- |
 | Costos unitarios  |  19%  |  MXN  |
 | ------------- | ------------- | ------------- |
 
