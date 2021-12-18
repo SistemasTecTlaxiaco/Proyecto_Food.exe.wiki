@@ -204,8 +204,11 @@ El presupuesto queda detallado en los siguientes conceptos y partidas:
 
 
 | Gastos de Personal  |  47%  |	MXN  |
+| ------------- | ------------- | ------------- |
 | Gastos por recursos tecnológicos  |	 28%  |	 MXN  |
+| ------------- | ------------- | ------------- |
 | Gastos por recursos físicos  |  3%  |  MXN  |
+| ------------- | ------------- | ------------- |
 | Gastos por servicios públicos  |  3%  |  MXN  |
 | ------------- | ------------- | ------------- |
 | Costos unitarios  |  19%  |  MXN  |
@@ -214,10 +217,15 @@ El presupuesto queda detallado en los siguientes conceptos y partidas:
 
 
 | Gastos de Personal  |  $135,000  |  MXN  |
+| ------------- | ------------- | ------------- |
 | Gastos por recursos tecnológicos  |  $80,000  |  MXN  |
+| ------------- | ------------- | ------------- |
 | Gastos por recursos físicos  |  $10,000  |  MXN  |
+| ------------- | ------------- | ------------- |
 | Gastos por servicios públicos  |  $10,000  |  MXN  |
+| ------------- | ------------- | ------------- |
 | Costos unitarios  |  $55,000  |  MXN  |
+| ------------- | ------------- | ------------- |
 | |  $290,000  |  MXN  |
 | ------------- | ------------- | ------------- |
 
