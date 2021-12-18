@@ -113,14 +113,17 @@ Persona de contacto 1: C. Nancy Velasco Santiago
 Tlaxiaco, Oaxaca.
 Teléfono: 953 171 25 45
 e-mail: nancyvelasco17@outlook.es 
+
 Persona de contacto 2: C. Dulce Belem Mendoza Acuña
 Tlaxiaco, Oaxaca.
 Teléfono: 953 240 22 13
 e-mail: dulcemensozaacuña21@outlook.es 
+
 Persona de contacto 3: C. Brenda López Pérez
 Tlaxiaco, Oaxaca.
 Teléfono: 953 156 57 35
 e-mail: brendalopezperez21@outlook.es 
+
 Persona de contacto 4: C. Jeser Leonel Peña Nieto
 Tlaxiaco, Oaxaca.
 Teléfono: 953 127 13 32
