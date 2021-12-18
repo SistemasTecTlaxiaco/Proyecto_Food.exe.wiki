@@ -1,0 +1,1 @@
+El sistema está creado para agilizar los servicios que los establecimientos de comida ofrecen a sus clientes, dentro del cual, se oferta el menú del día, las ofertas vigentes y un sistema de pedidos para automatizar dicho proceso.
