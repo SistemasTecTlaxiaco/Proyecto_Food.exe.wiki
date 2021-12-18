@@ -215,19 +215,14 @@ El presupuesto queda detallado en los siguientes conceptos y partidas:
 | ------------- | ------------- | ------------- |
 
 
-| ------------- | ------------- | ------------- |
+
 | Gastos de Personal  |  $135,000  |  MXN  |
-| ------------- | ------------- | ------------- |
 | Gastos por recursos tecnológicos  |  $80,000  |  MXN  |
-| ------------- | ------------- | ------------- |
 | Gastos por recursos físicos  |  $10,000  |  MXN  |
-| ------------- | ------------- | ------------- |
 | Gastos por servicios públicos  |  $10,000  |  MXN  |
-| ------------- | ------------- | ------------- |
 | Costos unitarios  |  $55,000  |  MXN  |
-| ------------- | ------------- | ------------- |
 | |  $290,000  |  MXN  |
-| ------------- | ------------- | ------------- |
+
 
 
 No obstante, el destino de las cantidades indicadas con anterioridad podrá ser variado en su aplicación cuando, a juicio del encargado del trabajo, sea necesario para la mejora del objeto del contrato, estando de acuerdo en ello por la sola firma de este contrato, las partes intervinientes en el mismo.
