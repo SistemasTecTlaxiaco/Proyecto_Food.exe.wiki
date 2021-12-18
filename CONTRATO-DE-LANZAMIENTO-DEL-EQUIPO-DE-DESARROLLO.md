@@ -101,30 +101,30 @@ A efectos de cualquier notificación relativa al presente contrato, se establece
 
 POR EMPRESA CLIENTE.
 
-     [D. Dña]. [Nombre]
-     [Domicilio]
-     Teléfono: [Nº teléfono]
-     e-mail: [e-mail]
+[D. Dña]. [Nombre]
+[Domicilio]
+Teléfono: [Nº teléfono]
+e-mail: [e-mail]
 
 
 POR EMPRESA DESARROLLADORA
 
-     Persona de contacto 1: C. Nancy Velasco Santiago
-     Tlaxiaco, Oaxaca.
-     Teléfono: 953 171 25 45
-     e-mail: nancyvelasco17@outlook.es 
-     Persona de contacto 2: C. Dulce Belem Mendoza Acuña
-     Tlaxiaco, Oaxaca.
-     Teléfono: 953 240 22 13
-     e-mail: dulcemensozaacuña21@outlook.es 
-     Persona de contacto 3: C. Brenda López Pérez
-     Tlaxiaco, Oaxaca.
-     Teléfono: 953 156 57 35
-     e-mail: brendalopezperez21@outlook.es 
-     Persona de contacto 4: C. Jeser Leonel Peña Nieto
-     Tlaxiaco, Oaxaca.
-     Teléfono: 953 127 13 32
-     e-mail: jeserpeñanieto21@outlook.es 
+Persona de contacto 1: C. Nancy Velasco Santiago
+Tlaxiaco, Oaxaca.
+Teléfono: 953 171 25 45
+e-mail: nancyvelasco17@outlook.es 
+Persona de contacto 2: C. Dulce Belem Mendoza Acuña
+Tlaxiaco, Oaxaca.
+Teléfono: 953 240 22 13
+e-mail: dulcemensozaacuña21@outlook.es 
+Persona de contacto 3: C. Brenda López Pérez
+Tlaxiaco, Oaxaca.
+Teléfono: 953 156 57 35
+e-mail: brendalopezperez21@outlook.es 
+Persona de contacto 4: C. Jeser Leonel Peña Nieto
+Tlaxiaco, Oaxaca.
+Teléfono: 953 127 13 32
+e-mail: jeserpeñanieto21@outlook.es 
 
 
 
@@ -202,6 +202,7 @@ El presupuesto queda detallado en los siguientes conceptos y partidas:
 
 
 | Gastos de Personal  |  47%  |	MXN  |
+| -             | -             | -             |
 | Gastos por recursos tecnológicos  |	 28%  |	 MXN  |
 | Gastos por recursos físicos  |  3%  |  MXN  |
 | Gastos por servicios públicos  |  3%  |  MXN  |
@@ -209,6 +210,7 @@ El presupuesto queda detallado en los siguientes conceptos y partidas:
 
 
 | Gastos de Personal  |  $135,000  |  MXN  |
+| -             | -             | -             |
 | Gastos por recursos tecnológicos  |  $80,000  |  MXN  |
 | Gastos por recursos físicos  |  $10,000  |  MXN  |
 | Gastos por servicios públicos  |  $10,000  |  MXN  |
