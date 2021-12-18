@@ -1,5 +1,3 @@
-![Logo de contrato]( https://github.com/SistemasTecTlaxiaco/Fundamentos-Ing.-Software/blob/Recursos/Logo%20contraro.png)
-
 ## CONTRATO DE DESARROLLO DE SOFTWARE ENTRE FOOD.EXE, TRABAJO COLABORATIVO DEL ITT Y WILFRIDO AMAYA HERNÁNDEZ 
 
 
@@ -222,9 +220,7 @@ El presupuesto queda detallado en los siguientes conceptos y partidas:
 | Gastos por recursos físicos  |  $10,000  |  MXN  |
 | -             | -             | -             |
 | Gastos por servicios públicos  |  $10,000  |  MXN  |
-| -             | -             | -             |
 | Costos unitarios  |  $55,000  |  MXN  |
-| -             | -             | -             |
 | |  $290,000  |  MXN  |
 
 
