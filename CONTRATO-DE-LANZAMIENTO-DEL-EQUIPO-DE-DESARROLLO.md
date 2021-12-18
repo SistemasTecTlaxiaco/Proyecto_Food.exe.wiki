@@ -25,6 +25,7 @@ III. Que en base a lo anterior, ambas partes acuerdan la suscripción del presen
 ### **CLAÚSULAS**
 
 **PRIMERA.- DEFINICIONES**
+
 Por mantenimiento correctivo se entiende en este contrato el definido en el estándar técnico de mantenimiento de software IEEE 1219-1998: “Modificaciones realizadas a un producto de software después de su entrega para corregir fallos descubiertos”.
 
 Por mantenimiento adaptativo o perfectivo, en este contrato se entiende el así definido en el mismo estándar técnico de mantenimiento de software IEEE 1219-1998: “Modificaciones realizadas a un producto de software después de su entrega para adaptar su funcionamiento a nuevas condiciones del entorno de operación, o para ampliar o modificar su funcionamiento”.
