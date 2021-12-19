@@ -22,7 +22,11 @@ En los siguientes diagramas se observan los datos relacionados con los gatos tec
 
 ![ Gastos por recursos tecnológicos]( https://github.com/SistemasTecTlaxiaco/Fundamentos-Ing.-Software/blob/Recursos/Gastos%20por%20recursos%20tecnol%C3%B3gicos.png)
 
+**GASTOS POR RECURSOS FÍSICOS**
+
 ![ Gastos por recursos físicos]( https://github.com/SistemasTecTlaxiaco/Fundamentos-Ing.-Software/blob/Recursos/Gastos%20por%20recursos%20tecnol%C3%B3gicos%20II.png)
+
+**GASTOS POR SERVICIOS PÚBLICOS**
 
 ![Gatos por servicios públicos]( https://github.com/SistemasTecTlaxiaco/Fundamentos-Ing.-Software/blob/Recursos/GASTOS%20POR%20SERVICIOS%20P%C3%9ABLICOS.png)
 
