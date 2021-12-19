@@ -22,6 +22,7 @@ A partir de un grafo de control G= (N, V), en donde N es un conjunto de nodos y 
 _**𝑉(𝐺) = 𝑒 − 𝑛 + 2**_
 
 Donde:
+
 e = representa el número de bordes en el diagrama de flujo de control
 
 n = representa la cantidad de nodos en el gráfico de flujo de control
