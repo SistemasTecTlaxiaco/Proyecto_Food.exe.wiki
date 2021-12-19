@@ -1,0 +1,1 @@
+![Vistas de casos de uso]( https://github.com/SistemasTecTlaxiaco/Fundamentos-Ing.-Software/blob/Recursos/Vistas%20casos%20de%20uso.jpg)
