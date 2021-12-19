@@ -8,7 +8,7 @@ _Contrato marco de desarrollo de software. En Tlaxiaco, Oaxaca. A 30 de Noviembr
 
 De una parte, Food.exe (en adelante, EMPRESA DESARROLLADORA) con domicilio en la ciudad de Tlaxiaco, y en su nombre y representación C. Nancy Velasco Santiago, actuando en calidad de Líder del proyecto, C. Dulce Belem Mendoza Acuña actuando en calidad de Programadora y Analista, C. Brenda López Pérez actuando en calidad de Tester y C. Jeser Leonel Peña Nieto actuando en calidad de Diseñador de base de datos.
 
-De otra parte, [Nombre empresa] (en adelante, EMPRESA CLIENTE) con CIF [CIF], con domicilio en [Nombre vía y nº], [Código Postal], de [Ciudad], inscrita en [registro de empresa que pudiera proceder] y en su nombre y representación [D. Dña.] [Nombre], actuando en calidad de cliente
+De otra parte, Wilfrido Amaya Hernández (en adelante, EMPRESA CLIENTE), con domicilio en Cerca de Rafael Carreño 11, San Antonio, 71200 Zimatlán de Álvarez, Oax., actuando en calidad de cliente.
 
 Los contratantes se reconocen recíprocamente, en el carácter en que intervienen, plena capacidad jurídica para contratar y en el caso de representar a terceros, cada uno de los intervinientes asegura que, el poder con el que actúa no ha sido revocado ni limitado, y que es bastante para obligar a sus representados en virtud de este CONTRATO DE DESARROLLO DE SOFTWARE y a tal objeto: 
 
@@ -101,10 +101,10 @@ A efectos de cualquier notificación relativa al presente contrato, se establece
 
 POR EMPRESA CLIENTE.
 
-[D. Dña]. [Nombre]
-[Domicilio]
-Teléfono: [Nº teléfono]
-e-mail: [e-mail]
+Cliente: Wilfrido Amaya Hernández
+Domicilio: Cerca de Rafael Carreño 11, San Antonio, 71200 Zimatlán de Álvarez, Oax
+Teléfono: 9512185665
+e-mail: wili_amher@gmail.com
 
 
 POR EMPRESA DESARROLLADORA
