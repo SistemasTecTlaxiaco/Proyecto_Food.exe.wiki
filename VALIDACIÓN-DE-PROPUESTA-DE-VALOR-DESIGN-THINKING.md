@@ -1,6 +1,7 @@
 Para verificar si hay valor con el cliente, se realizó una segunda intervención usando la herramienta Design Thinking, obteniendo los siguientes estándares.
 
 **PERFIL DEL CLIENTE**
+
 _I. Trabajo del cliente:_ Se contemplaron las actividades promedio.
 1. Funcionales: El establecimiento crea un menú variado, muchas veces sujetos a cambios por temporadas, también, acepta múltiples formas de pago, ya sea en efectivo o con tarjeta. Además, lleva un inventario o control de ventas, de los productos más consumidos para evaluar qué cambios realizar o qué conservar. El comensal, compara la calidad y precios de los establecimientos que visita, así como la rapidez y disponibilidad de atención.
 
