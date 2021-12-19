@@ -21,7 +21,7 @@ establecimientos de comida.
 OBJ-07 Brindar un servicio eficiente a los clientes de los distintos establecimientos
 de comida del lugar.
 
-### ** REQUISITOS DE INFORMACIÓN**
+### **REQUISITOS DE INFORMACIÓN**
 
 RI-01 Información del cliente
 
