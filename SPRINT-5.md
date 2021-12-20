@@ -13,20 +13,22 @@ A través de este sprint, se plasma en un diagrama de estructura de desglose (ED
 * Smartsheet.
 * Paquetería Office.
  
-LISTA DE FIGURAS
-Ilustración 1: Diagrama de estructura de desglose
-Ilustración 2: Diagrama de Gantt general
-Ilustración 3: Cronograma sprint 3
-Ilustración 4: Actividades a realizar
-Ilustración 5: historia comensal
-Ilustración 6: historia establecimiento
-Ilustración 7: historia establecimiento 
-Ilustración 8: historia comensal 
-Ilustración 9: Historia Jeser
-Ilustración 10: Historia Nancy
-Ilustración 11: Historia Dulce
-Ilustración 12: Historia Brenda
-Ilustración 13: Historias en progreso
+## LISTA DE FIGURAS<br/>
+Ilustración 1: Diagrama de estructura de desglose<br/>
+Ilustración 2: Diagrama de Gantt general<br/>
+Ilustración 3: Cronograma sprint 3<br/>
+Ilustración 4: Actividades a realizar<br/>
+Ilustración 5: historia comensal<br/>
+Ilustración 6: historia establecimiento<br/>
+Ilustración 7: historia establecimiento <br/>
+Ilustración 8: historia comensal <br/>
+Ilustración 9: Historia Jeser<br/>
+Ilustración 10: Historia Nancy<br/>
+Ilustración 11: Historia Dulce<br/>
+Ilustración 12: Historia Brenda<br/>
+Ilustración 13: Historias en progreso<br/>
  
-1.	DIAGRAMA DE ESTRUCTURA DE DESGLOSE (EDT)
+***
+
+1. DIAGRAMA DE ESTRUCTURA DE DESGLOSE (EDT)
 Con base en las fases del proyecto: Inicio, Planificación, ejecución, seguimiento y control y cierre, retomando todas las actividades antes hechas en sprints para su ejecución, se realizó el esquema:
