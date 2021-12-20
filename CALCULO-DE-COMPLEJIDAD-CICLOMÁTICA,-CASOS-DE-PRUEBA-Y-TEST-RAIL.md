@@ -83,8 +83,7 @@ V(G) = 3<br />
 ![CASO 4](https://github.com/SistemasTecTlaxiaco/Fundamentos-Ing.-Software/blob/264ea690fe4abadbe6afb60b416878adde6a0406/casos%20de%20prueba/Casos%20de%20prueba_page-0004.jpg)
 ![CASO 5](https://github.com/SistemasTecTlaxiaco/Fundamentos-Ing.-Software/blob/264ea690fe4abadbe6afb60b416878adde6a0406/casos%20de%20prueba/Casos%20de%20prueba_page-0005.jpg)
 ![CASO 6](https://github.com/SistemasTecTlaxiaco/Fundamentos-Ing.-Software/blob/264ea690fe4abadbe6afb60b416878adde6a0406/casos%20de%20prueba/Casos%20de%20prueba_page-0006.jpg)
-![CASO 7](https://github.com/SistemasTecTlaxiaco/Fundamentos-Ing.-Software/blob/master/Casos%20de%20prueba/Casos%20de%20prueba_page-0007.jpg)
-![CASO 8](https://github.com/SistemasTecTlaxiaco/Fundamentos-Ing.-Software/blob/master/Casos%20de%20prueba/Casos%20de%20prueba_page-0008.jpg)
+
 
 ***
 
