@@ -4,6 +4,8 @@
 ***
 <br />
 
+## **COMPLEJIDAD CICLOMATICA **
+
 **# 1.	Leer el documento para calcular la complejidad ciclomática de login que se diseño para el acceso al sistema.** <br /><br />
 Con base en la documentación proporcionada, se realizarán los grafos sabiendo que en principio cada instrucción se representará como un nodo. Ahora bien, existen dos tipos de instrucción: 
 a)	Las que tienen un sucesor único, como las asignaciones y las instrucciones de lectura;
@@ -89,7 +91,7 @@ V(G) = 3<br />
 
 ***
 
-**#  TEST CASE EN TEST RAIL**
+## **TEST CASE EN TEST RAIL**
 ***
 
 En la siguiente ilustración se muestran los detalles del proyecto a crear en TestRail. Se indica el nombre, la descripción y el repositorio a usar. 
