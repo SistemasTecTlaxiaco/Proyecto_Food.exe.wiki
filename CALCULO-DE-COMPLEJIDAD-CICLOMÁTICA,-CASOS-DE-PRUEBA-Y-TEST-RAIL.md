@@ -92,10 +92,10 @@ V(G) = 3<br />
 ***
 
 En la siguiente ilustración se muestran los detalles del proyecto a crear en TestRail. Se indica el nombre, la descripción y el repositorio a usar. 
-![](https://github.com/SistemasTecTlaxiaco/Fundamentos-Ing.-Software/blob/master/Casos%20de%20prueba/Caso%20de%20prueba%201.png)
+![Caso de Prueba 1](https://github.com/SistemasTecTlaxiaco/Fundamentos-Ing.-Software/blob/Recursos/Casos%20de%20prueba/Caso%20de%20prueba%201.png)
 
 Una vez creado el repositorio, se muestra la interfaz siguiente, en donde se detallan las pruebas realizadas, en este caso las graficas se encuentran vacías debido a que el proyecto es nuevo. 
-![](https://github.com/SistemasTecTlaxiaco/Fundamentos-Ing.-Software/blob/master/Casos%20de%20prueba/Caso%20de%20prueba%202.png)
+![Caso de Prueba 2](https://github.com/SistemasTecTlaxiaco/Fundamentos-Ing.-Software/blob/Recursos/Casos%20de%20prueba/Caso%20de%20prueba%202.png)
 
 Ahora nos dirigimos a la sección Test Cases, para agregar casos de prueba. Para tener una mejor organización, creamos dos secciones. La primera sección hace referencia al cliente. Indicamos el nombre de la sección y la descripción. 
 ![](https://github.com/SistemasTecTlaxiaco/Fundamentos-Ing.-Software/blob/master/Casos%20de%20prueba/Caso%20de%20prueba%203.png)
