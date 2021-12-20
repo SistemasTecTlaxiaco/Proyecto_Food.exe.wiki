@@ -1,34 +1,12 @@
 # DIAGRAMA DE DESGLOSE EDT
-***
-## OBJETIVO
-Definir con máximo detalle las tareas a realizar y los recursos necesarios para llevar a buen término el proyecto, creando un diagrama de desglose de trabajo (EDT) donde se tenga claridad sobre el alcance de tareas, orientación sobre la jerarquización de actividades y se conjunte con la realización de estimaciones de esfuerzo, costes y recursos definiendo el plan de proyecto.
-
-## DESCRIPCIÓN
-A través de este sprint, se plasma en un diagrama de estructura de desglose (EDT) las fases del proyecto: Inicio, Planificación, ejecución, seguimiento y control y cierre, retomando todas las actividades antes hechas en sprints para su ejecución. Además, se da continuidad a las historias de uso pendientes en el product backlog, empleando a GitHub como herramienta para su administración y seguimiento. Se hace uso de otras plantillas e incluso software para generar el cronograma de Gantt actualizado de las actividades a realizar, retomando las de este sprint y teniendo así un mayor control en los pendientes.
-
-## MATERIAL
-* Computadora.
-* GitHub.
-* Internet.
-* Smartsheet.
-* Paquetería Office.
- 
-## LISTA DE FIGURAS<br/>
-Ilustración 1: Diagrama de estructura de desglose<br/>
-Ilustración 2: Diagrama de Gantt general<br/>
-Ilustración 3: Cronograma sprint 3<br/>
-Ilustración 4: Actividades a realizar<br/>
-Ilustración 5: historia comensal<br/>
-Ilustración 6: historia establecimiento<br/>
-Ilustración 7: historia establecimiento <br/>
-Ilustración 8: historia comensal <br/>
-Ilustración 9: Historia Jeser<br/>
-Ilustración 10: Historia Nancy<br/>
-Ilustración 11: Historia Dulce<br/>
-Ilustración 12: Historia Brenda<br/>
-Ilustración 13: Historias en progreso<br/>
  
 ***
+Existen diversas herramientas de planificación  para la buena gestión de proyectos, definir alcance de los mismos, y los objetivos; sin embargo una adecuada definición de objetivos o alcance del producto no garantiza su  éxito, es preciso realizar el trabajo necesario (alcance) para lograr dichos  objetivos. Una herramienta muy útil para alcanzarlos , es definiendo el trabajo a realizar, lo que conlleva a descomponer el alcance y esto se logra con la  elaboración de la estructura desagregada de trabajos del proyecto (EDT) también conocida por su nombre en inglés Wok Breakdown Structure o WBS, es en  gestión de proyectos una descomposición jerárquica orientada al entregable, del trabajo a ser ejecutado por el equipo de proyecto, para cumplir con los objetivos de éste y crear los entregables requeridos.
+
+Una vez que el alcance del proyecto ha sido definido se puede crear la EDT del proyecto, la cual puede ser ajustada a lo largo del mismo, esta herramienta debe asegurar que el proyecto incluye todo el trabajo necesario y no incluye trabajo innecesario. Además proporciona ayuda para monitorear que actividades son completadas y medir el progreso del proyecto.
 
 1. DIAGRAMA DE ESTRUCTURA DE DESGLOSE (EDT)
 Con base en las fases del proyecto: Inicio, Planificación, ejecución, seguimiento y control y cierre, retomando todas las actividades antes hechas en sprints para su ejecución, se realizó el esquema:
+![](https://github.com/SistemasTecTlaxiaco/Fundamentos-Ing.-Software/blob/Recursos/EDT.png)
+
+
