@@ -1,0 +1,2 @@
+La nube permite almacenar y acceder a datos y programas a través de Internet en lugar del disco duro de su computadora. Los servicios basados en la nube, permiten a los usuarios simplemente disfrutar de los beneficios de la tecnología y confiar en que el proveedor del servicio se encargará del almacenamiento de archivos. Para conectar GitHub y heroku se realizará lo siguiente, se selecciona GitHub.
+![](https://github.com/SistemasTecTlaxiaco/Fundamentos-Ing.-Software/blob/desbrenda/Captura%20de%20pantalla.png)
