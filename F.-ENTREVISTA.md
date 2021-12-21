@@ -118,3 +118,16 @@ D: No, y en el equipo que hemos trabajado tampoco.
 37. Algún consejo que pueda proporcionarnos para encajar en el desarrollo de un proyecto de software.
 A: Lo que deben de tener en cuenta es que deben de tener una buena comunicación con sus compañeros de trabajo y con el cliente, que deben de conocer las metodologías, tienen que saber lo que son las normas y estándares del proyecto, todo lo relacionado a la documentación y saberlo documentar no es redactar por redactar. Si no tienes una buena documentación desde el principio al fin de tu proyecto no van a saber como funciona. Y también que no se queden únicamente con lo que les enseñan los docentes, si no que ustedes mismos aprendan, investiguen. Desarrollen un proyecto ustedes, documéntelo. 
 D: Saber las especificaciones del área, encontrar la tecnología que les guste. Y el análisis, la estimación de costos y la estimación de tiempos.
+
+## CONCLUSIÓN
+Con presente entrevista a un gestor de proyectos de software, escuchar las respuestas que preparamos nos ayudaron en gran medida a tener una visión de las habilidades y las cualidades más importantes que debemos desarrollar, si la gestión de proyectos de software es realmente importante dentro de una empresa desarrolladora de software, que errores no debemos cometer, la organiza del trabajo, cuáles se considera buenas prácticas al momento de tomar un proyecto.
+Fue posible ampliar algunos conocimientos, como saber de la programación extrema (XP), donde, para emplear esta metodología de desarrollo de la ingeniería de software, hay que reconocer los tres elementos que le permiten funcionar correctamente: los valores, los principios y las prácticas. El proceso de trabajo es circular y empieza con la planificación, seguido por el diseño, desarrollo y las pruebas. Aquí es cuando se cierra el círculo y se sigue hacia el siguiente proyecto o se vuelve empezar. También nos proporcionaron herramientas que podrías sernos de utilidad para administrar las actividades y tiempos de forma correcta, entre ellos Trello; un software de administración de proyectos con interfaz web y con cliente para iOS y Android para organizar proyectos. 
+Los resultados de las preguntas realizadas al gestor de proyectos de software nos permitieron tener una idea de cómo llevar a cabo ser un buen gestor de proyectos de software. De igual manera escuchamos la experiencia que han tenido lo largo de su carrera profesional, que desafíos han superado con éxito, lo cual nos dio el conocimiento y la posibilidad de elegir entre varias alternativas y la seguridad necesaria para tomar nuestra vida profesional. Escuchar cómo se sienten valorados como profesionales nos ayuda a aumentar la confianza en nosotros mismos para superar cualquier obstáculo que nos prepara nuestro futuro como profesionalitas.
+
+
+
+
+
+
+
+
