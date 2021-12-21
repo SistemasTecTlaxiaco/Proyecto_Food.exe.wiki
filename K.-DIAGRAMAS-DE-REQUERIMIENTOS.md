@@ -1,1 +1,1 @@
-DIAGRAMAS DE REQUERIMIENTOS
+![Diagrama de Requerimientos](https://github.com/SistemasTecTlaxiaco/Fundamentos-Ing.-Software/blob/Recursos/Diagrama%20de%20requerimientos.png)
