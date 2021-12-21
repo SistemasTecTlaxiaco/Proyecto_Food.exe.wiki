@@ -21,7 +21,7 @@ Bajo el argumento de que al venir de generaciones donde las redes sociales han a
 
 ### App 
 
-[App en Heroku](https://profood.herokuapp.com/)
+[App en Heroku](http://profood.herokuapp.com)
 
 ***
 ### Integrantes del equipo
